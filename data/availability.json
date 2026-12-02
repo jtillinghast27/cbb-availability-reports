@@ -15,7 +15,7 @@
     {
      "away": "Valparaiso",
      "date": "2026-12-02",
-     "gameId": "10003676",
+     "gameId": "10003677",
      "home": "UIC",
      "location": "Chicago, IL",
      "neutral": false,
@@ -113,7 +113,7 @@
       {
        "number": "44",
        "player": "Sader Servilus",
-       "status": "Doubtful",
+       "status": "Out",
        "team": "Valparaiso"
       },
       {
@@ -207,10 +207,10 @@
        "team": "UIC"
       }
      ],
-     "postedTime": "21:00:00",
-     "postedUtc": "2026-12-02T03:00:00Z",
-     "publishDate": "2026-12-01",
-     "reportType": "Initial",
+     "postedTime": "16:00:00",
+     "postedUtc": "2026-12-02T22:00:00Z",
+     "publishDate": "2026-12-02",
+     "reportType": "Game Day",
      "startUtc": "2026-12-03T00:00:00Z",
      "time": "18:00:00",
      "tz": "CT"
@@ -219,7 +219,7 @@
    "sourceUrl": "https://mvc-sports.com/sports/2025/12/27/MBB_1227251036.aspx"
   }
  },
- "contentHash": "925f6f38ba68f55a",
- "fetchedUtc": "2026-12-02T03:30:41Z",
+ "contentHash": "83139998d8cce2f8",
+ "fetchedUtc": "2026-12-02T22:00:36Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
