@@ -1,0 +1,225 @@
+{
+ "conferences": {
+  "A10": {
+   "games": [],
+   "sourceUrl": "https://atlantic10.com/sports/2025/12/3/availability-reporting-mbb-current"
+  },
+  "BigEast": {
+   "games": [],
+   "players": [],
+   "sourceUrl": "https://www.bigeast.com/sports/2025/11/26/2526_mbb_availability_reports.aspx",
+   "text": "No BIG EAST Games Today"
+  },
+  "MVC": {
+   "games": [
+    {
+     "away": "Valparaiso",
+     "date": "2026-12-02",
+     "gameId": "10003676",
+     "home": "UIC",
+     "location": "Chicago, IL",
+     "neutral": false,
+     "players": [
+      {
+       "number": "0",
+       "player": "Rajan Roberts",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "1",
+       "player": "Justus McNair",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "2",
+       "player": "Rakim Chaney",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "3",
+       "player": "Dylan Moles",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "4",
+       "player": "Bruno Alocen",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "5",
+       "player": "Camden Webster",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "7",
+       "player": "JT Pettigrew",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "10",
+       "player": "Justin Curry",
+       "status": "Out",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "11",
+       "player": "George Richardson",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "12",
+       "player": "Kai Yu",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "13",
+       "player": "Carter Hopoi",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "14",
+       "player": "Hudson Scroggins",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "15",
+       "player": "Kobe Walker",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "23",
+       "player": "Terron Garrett",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "32",
+       "player": "Nick Lombardi",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "44",
+       "player": "Sader Servilus",
+       "status": "Doubtful",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "0",
+       "player": "Ahmad Henderson",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "1",
+       "player": "Jayce Nathaniel",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "2",
+       "player": "Elijah Garrett",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "3",
+       "player": "Asa Thomas",
+       "status": "Out",
+       "team": "UIC"
+      },
+      {
+       "number": "4",
+       "player": "Nano Barrantes",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "5",
+       "player": "Rashund Washington",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "6",
+       "player": "DJ Hudson",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "8",
+       "player": "Mario Wooden",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "10",
+       "player": "Lucas Scroggins",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "13",
+       "player": "Rocco Pagliocca",
+       "status": "Out",
+       "team": "UIC"
+      },
+      {
+       "number": "14",
+       "player": "Andy Johnson",
+       "status": "Out",
+       "team": "UIC"
+      },
+      {
+       "number": "18",
+       "player": "Dikembe Shaw",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "22",
+       "player": "Mekhi Lowery",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "23",
+       "player": "Gabe Cupps",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "55",
+       "player": "Benny Gealer",
+       "status": "Available",
+       "team": "UIC"
+      }
+     ],
+     "postedTime": "21:00:00",
+     "postedUtc": "2026-12-02T03:00:00Z",
+     "publishDate": "2026-12-01",
+     "reportType": "Initial",
+     "startUtc": "2026-12-03T00:00:00Z",
+     "time": "18:00:00",
+     "tz": "CT"
+    }
+   ],
+   "sourceUrl": "https://mvc-sports.com/sports/2025/12/27/MBB_1227251036.aspx"
+  }
+ },
+ "contentHash": "925f6f38ba68f55a",
+ "fetchedUtc": "2026-12-02T03:30:41Z",
+ "note": "Public conference availability reports; see each sourceUrl for the official report."
+}
