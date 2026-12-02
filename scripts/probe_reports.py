@@ -15,7 +15,19 @@ async def probe(browser, name, url):
     ctx = await browser.new_context(viewport={"width": 1280, "height": 1600})
     page = await ctx.new_page()
     hosts = []
+    apis = []
     page.on("request", lambda r: hosts.append(r.url.split("?")[0]) if "hdintelligence" in r.url else None)
+
+    async def keep(resp):
+        if "hdintelligence" in resp.url and "/api/" in resp.url:
+            try:
+                body = await resp.text()
+            except Exception as e:  # noqa: BLE001
+                body = "body error: " + str(e)[:80]
+            apis.append({"url": resp.url[:200], "method": resp.request.method,
+                         "post": (resp.request.post_data or "")[:300], "status": resp.status, "body": body[:3000]})
+
+    page.on("response", lambda r: asyncio.ensure_future(keep(r)))
     out = {"name": name, "url": url}
     try:
         await page.goto(url, wait_until="domcontentloaded", timeout=45000)
@@ -30,6 +42,7 @@ async def probe(browser, name, url):
                 texts.append("frame text error: " + str(e)[:120])
         out["frame_text"] = texts
         out["hdi_requests"] = sorted(set(hosts))[:15]
+        out["api"] = apis
         await page.screenshot(path=f"shots/{name.replace(' ', '_')}.png", full_page=True)
     except Exception as e:  # noqa: BLE001
         out["error"] = str(e)[:200]
@@ -42,7 +55,7 @@ async def main():
     async with async_playwright() as p:
         browser = await p.chromium.launch()
         for name, url in PAGES.items():
-            print(json.dumps(await probe(browser, name, url), indent=1)[:4000], flush=True)
+            print(json.dumps(await probe(browser, name, url), indent=1)[:20000], flush=True)
         await browser.close()
 
 asyncio.run(main())
