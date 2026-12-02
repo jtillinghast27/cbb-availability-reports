@@ -24,8 +24,18 @@ async def probe(browser, name, url):
                 body = await resp.text()
             except Exception as e:  # noqa: BLE001
                 body = "body error: " + str(e)[:80]
+            try:  # drop embedded images (data: URLs) so the report fields are readable
+                def strip(v):
+                    if isinstance(v, dict):
+                        return {k: strip(x) for k, x in v.items() if not (isinstance(x, str) and x.startswith("data:"))}
+                    if isinstance(v, list):
+                        return [strip(x) for x in v]
+                    return v
+                body = json.dumps(strip(json.loads(body)))
+            except Exception:  # noqa: BLE001
+                pass
             apis.append({"url": resp.url[:200], "method": resp.request.method,
-                         "post": (resp.request.post_data or "")[:300], "status": resp.status, "body": body[:3000]})
+                         "post": (resp.request.post_data or "")[:300], "status": resp.status, "body": body[:12000]})
 
     page.on("response", lambda r: asyncio.ensure_future(keep(r)))
     out = {"name": name, "url": url}
@@ -55,7 +65,7 @@ async def main():
     async with async_playwright() as p:
         browser = await p.chromium.launch()
         for name, url in PAGES.items():
-            print(json.dumps(await probe(browser, name, url), indent=1)[:20000], flush=True)
+            print(json.dumps(await probe(browser, name, url), indent=1)[:40000], flush=True)
         await browser.close()
 
 asyncio.run(main())
