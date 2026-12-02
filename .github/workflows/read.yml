@@ -1,0 +1,33 @@
+name: Read availability reports
+on:
+  schedule:
+    # every 15 minutes, 11 AM - 10:45 PM Arizona (UTC-7)
+    - cron: '7,22,37,52 18-23 * * *'
+    - cron: '7,22,37,52 0-5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: read-reports
+  cancel-in-progress: false
+jobs:
+  read:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --disable-pip-version-check playwright==1.58.0
+          python -m playwright install --with-deps chromium
+      - run: python scripts/read_reports.py
+      - name: Commit if the reports changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/availability.json
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "Availability reports $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -q && git push -q

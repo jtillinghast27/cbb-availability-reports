@@ -6,3 +6,10 @@ Missouri Valley conferences publish on their own websites, and saves the listed 
 
 - Public data only; every entry links back to the conference's official report.
 - No credentials, keys or private data are stored here.
+
+## How it works
+- `scripts/read_reports.py` opens each conference's report page in a headless browser (as a visitor would)
+  and saves the listed players and statuses to `data/availability.json` (game, teams, report type, posted
+  time, player, jersey number, status, and the page it came from).
+- `.github/workflows/read.yml` runs it every 15 minutes from 11 AM to 10:45 PM Arizona time and commits
+  the file only when a report changes.
