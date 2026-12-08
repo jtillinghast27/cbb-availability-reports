@@ -3,18 +3,20 @@ import datetime, json, pathlib, sys, time, urllib.request
 
 URL = 'https://barttorvik.com/2027_team_results.json'
 out = pathlib.Path('data'); out.mkdir(exist_ok=True)
-req = urllib.request.Request(URL, headers={'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json'})
+req = urllib.request.Request(URL, headers={'User-Agent': 'cbb-availability-reports (GitHub Actions; one request per day)', 'Accept': 'application/json'})
 rows = None
 for attempt in range(3):
     try:
         with urllib.request.urlopen(req, timeout=40) as r:
             rows = json.load(r)
         break
-    except Exception as e:  # Torvik sometimes refuses a runner (HTTP 403); retry, then keep the last saved ratings
+    except Exception as e:  # a refusal (HTTP 403) is not retried; other errors get up to 3 tries
         print(f'attempt {attempt + 1}: {e}')
+        if getattr(e, 'code', None) == 403:
+            break
         time.sleep(45)
 if rows is None:
-    print('::warning::Torvik refused all 3 attempts; keeping the last saved ratings')
+    print('::warning::Torvik did not answer; keeping the last saved ratings')
     sys.exit(0)
 if len(rows) != 365:
     raise SystemExit(f'expected 365 teams, got {len(rows)}')
