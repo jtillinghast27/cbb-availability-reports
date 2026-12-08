@@ -13,3 +13,8 @@ Missouri Valley conferences publish on their own websites, and saves the listed 
   time, player, jersey number, status, and the page it came from).
 - `.github/workflows/read.yml` runs it every 15 minutes from 11 AM to 10:45 PM Arizona time and commits
   the file only when a report changes.
+
+## Torvik team ratings
+- `scripts/torvik_team.py` saves Torvik's public 2027 team ratings (`barttorvik.com/2027_team_results.json`) as
+  `data/torvik_team_2027.txt` (one `team|record|adjoe|adjde|tempo` entry per team) for the sheet's morning model run.
+- `.github/workflows/torvik.yml` runs it at 4:40 AM Arizona and on request, and commits only when the ratings change.

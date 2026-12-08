@@ -1,0 +1,28 @@
+name: Torvik team ratings
+# Public Torvik team ratings (2027_team_results.json) saved as data/torvik_team_2027.txt for the
+# CBB model's morning run (owner, Dec 8 2026). Public data only; no credentials.
+on:
+  schedule:
+    # 4:40 AM Arizona (UTC-7); scheduled starts can run late, the model run also dispatches it
+    - cron: '40 11 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: torvik-team
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/torvik_team.py
+      - name: Commit if the ratings changed
+        run: |
+          if git diff --quiet -- data/torvik_team_2027.txt && git ls-files --error-unmatch data/torvik_team_2027.txt >/dev/null 2>&1; then echo "ratings unchanged"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/torvik_team_2027.txt data/torvik_team_status.json
+          git commit -m "Torvik team ratings $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -q && git push -q
