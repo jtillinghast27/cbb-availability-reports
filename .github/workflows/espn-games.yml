@@ -1,0 +1,38 @@
+name: ESPN finished games
+# Public ESPN game summaries (box score + play-by-play) for finished men's D1 games, saved on branch
+# `espn-games` (last 4 days only, one commit, force-pushed) for the CBB model's same-night runs. Public data only.
+on:
+  schedule:
+    # every 20 minutes, 10 AM - 1:40 AM Arizona (UTC-7) = 17:00-08:40 UTC
+    - cron: '5,25,45 17-23 * * *'
+    - cron: '5,25,45 0-8 * * *'
+  workflow_dispatch:
+    inputs:
+      dates:
+        description: 'YYYYMMDD dates separated by spaces (blank = yesterday + today)'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: espn-games
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore saved games
+        run: |
+          git fetch -q --depth 1 origin espn-games && git checkout -q origin/espn-games -- games 2>/dev/null || true
+          git reset -q
+      - run: python3 scripts/espn_games.py ${{ github.event.inputs.dates }}
+      - name: Keep the last 4 days and publish
+        run: |
+          keep=$(for i in 0 1 2 3; do date -u -d "-7 hours -$i days" +%Y%m%d; done)
+          for d in games/*/; do b=$(basename "$d"); echo "$keep ${{ github.event.inputs.dates }}" | grep -qw "$b" || rm -rf "$d"; done
+          tmp=$(mktemp -d); cp -r games "$tmp/"; cd "$tmp"
+          git init -q -b espn-games && git add games
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "ESPN finished games $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" espn-games
