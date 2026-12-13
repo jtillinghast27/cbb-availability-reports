@@ -1,6 +1,8 @@
 name: Game notes finder probe (read-only, temporary)
 on:
   workflow_dispatch:
+  push:
+    branches: [probe-notes]
 permissions:
   contents: read
 jobs:
