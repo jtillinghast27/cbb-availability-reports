@@ -190,6 +190,7 @@ def read(prev_entry=None, now=None, test_url=None):
 
 if __name__ == "__main__":
     import sys
-    e, lg = read(test_url=sys.argv[1] if len(sys.argv) > 1 else None)
+    arg = sys.argv[1] if len(sys.argv) > 1 else ""
+    e, lg = read(test_url=arg if arg.startswith("http") else None)  # "discover" = normal run, prints only
     print(json.dumps(lg, indent=1)[:4000])
     print(json.dumps(e, indent=1)[:4000])

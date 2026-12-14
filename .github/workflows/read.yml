@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       sunbelt_test_url:
-        description: Only parse this Sun Belt PDF and print the result (writes nothing)
+        description: Sun Belt test (writes nothing) - a PDF URL, or 'discover' for the normal search
         required: false
         default: ''
 permissions:
