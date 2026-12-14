@@ -36,6 +36,8 @@ jobs:
           python -m pip install --disable-pip-version-check playwright==1.58.0 pypdf==5.1.0
           python -m playwright install --with-deps chromium
       - if: inputs.sunbelt_test_url == ''
+        env:
+          SUNBELT_ON: '1'
         run: python scripts/read_reports.py
       - name: Commit if the reports changed
         if: inputs.sunbelt_test_url == ''

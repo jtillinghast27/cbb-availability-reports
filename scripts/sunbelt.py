@@ -144,6 +144,9 @@ def read(prev_entry=None, now=None, test_url=None):
         if not data.startswith(b"%PDF"):
             continue
         day = game_day_of(url, now_ct)
+        if day is not None and day.date() < (now_ct - timedelta(days=1)).date() and not test_url:
+            log["pdfs"].append({"url": url, "skipped": "old report"})
+            continue
         kind = "Gameday" if "gameday" in url.lower() else "Initial" if "initial" in url.lower() else "Report"
         text, teams = parse_pdf(data)
         entry = {"url": url, "kind": kind, "teams": {k: len(v["players"]) for k, v in teams.items()}, "chars": len(text)}
