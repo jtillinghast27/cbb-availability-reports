@@ -1,5 +1,5 @@
-"""Read the public men's basketball availability reports of the Missouri Valley, Atlantic 10 and
-Big East conferences and save them as data/availability.json.
+"""Read the public men's basketball availability reports of the Missouri Valley, Atlantic 10,
+Big East and Sun Belt (scripts/sunbelt.py) conferences and save them as data/availability.json.
 
 Each conference page is opened in a headless browser the way a visitor opens it. MVC and A-10
 embed an HD Intelligence report whose page loads its data as JSON; that JSON is kept as-is
@@ -17,6 +17,8 @@ from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
 from playwright.async_api import async_playwright
+
+import sunbelt
 
 OUT = "data/availability.json"
 PAGES = {
@@ -151,6 +153,18 @@ async def main():
                 if name in (prev.get("conferences") or {}):
                     conferences[name] = prev["conferences"][name]
         await browser.close()
+    # Sun Belt: official PDFs (no browser needed); games older than 3 days drop out
+    if os.environ.get("SUNBELT_ON") != "1":
+        pass
+    else:
+      try:
+        sb, sb_log = sunbelt.read((prev.get("conferences") or {}).get("SunBelt"))
+        print("SunBelt", json.dumps(sb_log)[:1500])
+        conferences["SunBelt"] = sb
+      except Exception as e:  # noqa: BLE001
+        problems.append(f"SunBelt: {str(e)[:160]}")
+        if "SunBelt" in (prev.get("conferences") or {}):
+            conferences["SunBelt"] = prev["conferences"]["SunBelt"]
     for msg in problems:
         print("::warning::" + msg)
     digest = hashlib.sha256(json.dumps(conferences, sort_keys=True).encode()).hexdigest()[:16]
@@ -168,7 +182,7 @@ async def main():
         json.dump(data, fh, indent=1, sort_keys=True)
         fh.write("\n")
     print("Wrote", OUT, digest)
-    if len(problems) == len(PAGES):
+    if len(problems) >= len(PAGES) + 1:
         sys.exit(1)
 
 

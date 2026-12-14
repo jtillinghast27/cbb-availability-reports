@@ -5,6 +5,11 @@ on:
     - cron: '7,22,37,52 18-23 * * *'
     - cron: '7,22,37,52 0-5 * * *'
   workflow_dispatch:
+    inputs:
+      sunbelt_test_url:
+        description: Only parse this Sun Belt PDF and print the result (writes nothing)
+        required: false
+        default: ''
 permissions:
   contents: write
 concurrency:
@@ -19,11 +24,21 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: |
-          python -m pip install --disable-pip-version-check playwright==1.58.0
+      - name: Sun Belt PDF test only
+        if: inputs.sunbelt_test_url != ''
+        env:
+          TEST_URL: ${{ inputs.sunbelt_test_url }}
+        run: |
+          python -m pip install --disable-pip-version-check pypdf==5.1.0
+          python scripts/sunbelt.py "$TEST_URL"
+      - if: inputs.sunbelt_test_url == ''
+        run: |
+          python -m pip install --disable-pip-version-check playwright==1.58.0 pypdf==5.1.0
           python -m playwright install --with-deps chromium
-      - run: python scripts/read_reports.py
+      - if: inputs.sunbelt_test_url == ''
+        run: python scripts/read_reports.py
       - name: Commit if the reports changed
+        if: inputs.sunbelt_test_url == ''
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
