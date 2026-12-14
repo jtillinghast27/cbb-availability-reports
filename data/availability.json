@@ -11,7 +11,40 @@
    "text": "No BIG EAST Games Today"
   },
   "MVC": {
-   "games": [],
+   "games": [
+    {
+     "away": "Indiana State",
+     "date": "2026-12-15",
+     "gameId": "10003927",
+     "home": "UIC",
+     "location": "Chicago, IL",
+     "neutral": false,
+     "players": [],
+     "postedTime": "21:00:00",
+     "postedUtc": "2026-12-15T03:00:00Z",
+     "publishDate": "2026-12-14",
+     "reportType": "Report Pending",
+     "startUtc": "2026-12-16T00:00:00Z",
+     "time": "18:00:00",
+     "tz": "CT"
+    },
+    {
+     "away": "Drake",
+     "date": "2026-12-15",
+     "gameId": "10004100",
+     "home": "Evansville",
+     "location": "Evansville, IN",
+     "neutral": false,
+     "players": [],
+     "postedTime": "21:00:00",
+     "postedUtc": "2026-12-15T03:00:00Z",
+     "publishDate": "2026-12-14",
+     "reportType": "Report Pending",
+     "startUtc": "2026-12-16T01:00:00Z",
+     "time": "19:00:00",
+     "tz": "CT"
+    }
+   ],
    "sourceUrl": "https://mvc-sports.com/sports/2025/12/27/MBB_1227251036.aspx"
   },
   "SunBelt": {
@@ -19,7 +52,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "a3a1f1466a60f8b9",
- "fetchedUtc": "2026-12-14T00:14:22Z",
+ "contentHash": "d145d9314c8d117e",
+ "fetchedUtc": "2026-12-14T07:45:55Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
