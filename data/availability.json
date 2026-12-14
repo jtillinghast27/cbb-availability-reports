@@ -13,9 +13,13 @@
   "MVC": {
    "games": [],
    "sourceUrl": "https://mvc-sports.com/sports/2025/12/27/MBB_1227251036.aspx"
+  },
+  "SunBelt": {
+   "games": [],
+   "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "60e091cb5779e19e",
- "fetchedUtc": "2026-12-03T20:00:35Z",
+ "contentHash": "a3a1f1466a60f8b9",
+ "fetchedUtc": "2026-12-14T00:14:22Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
