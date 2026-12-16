@@ -15,7 +15,7 @@
     {
      "away": "Indiana State",
      "date": "2026-12-15",
-     "gameId": "10003927",
+     "gameId": "10003928",
      "home": "UIC",
      "location": "Chicago, IL",
      "neutral": false,
@@ -41,7 +41,7 @@
       {
        "number": "3",
        "player": "EJ Hazelett",
-       "status": "Doubtful",
+       "status": "Out",
        "team": "Indiana State"
       },
       {
@@ -53,7 +53,7 @@
       {
        "number": "7",
        "player": "Karmani Gregory",
-       "status": "Available",
+       "status": "Game Time Decision",
        "team": "Indiana State"
       },
       {
@@ -207,18 +207,34 @@
        "team": "UIC"
       }
      ],
-     "postedTime": "21:00:00",
-     "postedUtc": "2026-12-15T03:00:00Z",
-     "publishDate": "2026-12-14",
-     "reportType": "Initial",
+     "postedTime": "16:00:00",
+     "postedUtc": "2026-12-15T22:00:00Z",
+     "publishDate": "2026-12-15",
+     "reportType": "Game Day",
      "startUtc": "2026-12-16T00:00:00Z",
      "time": "18:00:00",
      "tz": "CT"
     },
     {
+     "away": "Illinois State",
+     "date": "2026-12-17",
+     "gameId": "10004088",
+     "home": "Murray State",
+     "location": "Murray, KY",
+     "neutral": false,
+     "players": [],
+     "postedTime": "21:00:00",
+     "postedUtc": "2026-12-17T03:00:00Z",
+     "publishDate": "2026-12-16",
+     "reportType": "Report Pending",
+     "startUtc": "2026-12-17T23:00:00Z",
+     "time": "17:00:00",
+     "tz": "CT"
+    },
+    {
      "away": "Drake",
      "date": "2026-12-15",
-     "gameId": "10004100",
+     "gameId": "10004101",
      "home": "Evansville",
      "location": "Evansville, IN",
      "neutral": false,
@@ -358,7 +374,7 @@
       {
        "number": "9",
        "player": "Max Langenfeld",
-       "status": "Available",
+       "status": "Game Time Decision",
        "team": "Evansville"
       },
       {
@@ -370,7 +386,7 @@
       {
        "number": "23",
        "player": "AJ Casey",
-       "status": "Questionable",
+       "status": "Available",
        "team": "Evansville"
       },
       {
@@ -398,10 +414,10 @@
        "team": "Evansville"
       }
      ],
-     "postedTime": "21:00:00",
-     "postedUtc": "2026-12-15T03:00:00Z",
-     "publishDate": "2026-12-14",
-     "reportType": "Initial",
+     "postedTime": "17:00:00",
+     "postedUtc": "2026-12-15T23:00:00Z",
+     "publishDate": "2026-12-15",
+     "reportType": "Game Day",
      "startUtc": "2026-12-16T01:00:00Z",
      "time": "19:00:00",
      "tz": "CT"
@@ -414,7 +430,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "d9c8a49f225c4041",
- "fetchedUtc": "2026-12-15T13:52:55Z",
+ "contentHash": "0a58c67f2ee06a85",
+ "fetchedUtc": "2026-12-16T08:29:40Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
