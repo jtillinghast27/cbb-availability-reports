@@ -208,6 +208,38 @@
      "startUtc": "2026-12-17T23:00:00Z",
      "time": "17:00:00",
      "tz": "CT"
+    },
+    {
+     "away": "Northern Iowa",
+     "date": "2026-12-18",
+     "gameId": "10004094",
+     "home": "Southern Illinois",
+     "location": "Carbondale, IL",
+     "neutral": false,
+     "players": [],
+     "postedTime": "21:00:00",
+     "postedUtc": "2026-12-18T03:00:00Z",
+     "publishDate": "2026-12-17",
+     "reportType": "Report Pending",
+     "startUtc": "2026-12-19T01:00:00Z",
+     "time": "19:00:00",
+     "tz": "CT"
+    },
+    {
+     "away": "Belmont",
+     "date": "2026-12-18",
+     "gameId": "10004096",
+     "home": "Bradley",
+     "location": "Peoria, IL",
+     "neutral": false,
+     "players": [],
+     "postedTime": "21:00:00",
+     "postedUtc": "2026-12-18T03:00:00Z",
+     "publishDate": "2026-12-17",
+     "reportType": "Report Pending",
+     "startUtc": "2026-12-19T01:00:00Z",
+     "time": "19:00:00",
+     "tz": "CT"
     }
    ],
    "sourceUrl": "https://mvc-sports.com/sports/2025/12/27/MBB_1227251036.aspx"
@@ -217,7 +249,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "fc5c5e200aa97da7",
- "fetchedUtc": "2026-12-17T05:41:40Z",
+ "contentHash": "0c6db489993ad9ad",
+ "fetchedUtc": "2026-12-17T11:58:25Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
