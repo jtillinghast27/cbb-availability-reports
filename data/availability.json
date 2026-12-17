@@ -19,11 +19,192 @@
      "home": "Murray State",
      "location": "Murray, KY",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "Noah Cleveland",
+       "status": "Probable",
+       "team": "Illinois State"
+      },
+      {
+       "number": "1",
+       "player": "Deng Garang",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "2",
+       "player": "Isaac Ericksen",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "3",
+       "player": "Mason Klabo",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "4",
+       "player": "Leyton Wolf",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "5",
+       "player": "Demarion Burch",
+       "status": "Out",
+       "team": "Illinois State"
+      },
+      {
+       "number": "9",
+       "player": "Malik Messina-Moore",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "11",
+       "player": "Johnny Kinziger",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "12",
+       "player": "Matthew Szafoni",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "13",
+       "player": "Ty Blake",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "15",
+       "player": "Nick Allen",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "24",
+       "player": "Zaxton King",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "25",
+       "player": "Jordan Williams",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "33",
+       "player": "Louie Semona",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "35",
+       "player": "Chase Walker",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "0",
+       "player": "Kaden Magwood",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "2",
+       "player": "Mathis Courbon",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "4",
+       "player": "Mark Padjen",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "6",
+       "player": "Christian Jones",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "7",
+       "player": "Ben Shtolzberg",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "8",
+       "player": "Talis Soulhac",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "9",
+       "player": "Pavle Nikolic",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "11",
+       "player": "Brigham Rogers",
+       "status": "Questionable",
+       "team": "Murray State"
+      },
+      {
+       "number": "13",
+       "player": "Navon Shabazz",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "14",
+       "player": "Lachlan Crate",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "16",
+       "player": "Jonas Boulefaa",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "23",
+       "player": "Shon Tupuola",
+       "status": "Out",
+       "team": "Murray State"
+      },
+      {
+       "number": "25",
+       "player": "Dillon Butler",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "34",
+       "player": "Brayden Shorter",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "77",
+       "player": "Roman Domon",
+       "status": "Available",
+       "team": "Murray State"
+      }
+     ],
      "postedTime": "21:00:00",
      "postedUtc": "2026-12-17T03:00:00Z",
      "publishDate": "2026-12-16",
-     "reportType": "Report Pending",
+     "reportType": "Initial",
      "startUtc": "2026-12-17T23:00:00Z",
      "time": "17:00:00",
      "tz": "CT"
@@ -36,7 +217,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "a4025afcde8fc1e5",
- "fetchedUtc": "2026-12-16T23:58:28Z",
+ "contentHash": "fc5c5e200aa97da7",
+ "fetchedUtc": "2026-12-17T05:41:40Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
