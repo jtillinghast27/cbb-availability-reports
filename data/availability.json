@@ -15,7 +15,7 @@
     {
      "away": "Illinois State",
      "date": "2026-12-17",
-     "gameId": "10004088",
+     "gameId": "10004089",
      "home": "Murray State",
      "location": "Murray, KY",
      "neutral": false,
@@ -23,7 +23,7 @@
       {
        "number": "0",
        "player": "Noah Cleveland",
-       "status": "Probable",
+       "status": "Available",
        "team": "Illinois State"
       },
       {
@@ -155,7 +155,7 @@
       {
        "number": "11",
        "player": "Brigham Rogers",
-       "status": "Questionable",
+       "status": "Available",
        "team": "Murray State"
       },
       {
@@ -201,10 +201,10 @@
        "team": "Murray State"
       }
      ],
-     "postedTime": "21:00:00",
-     "postedUtc": "2026-12-17T03:00:00Z",
-     "publishDate": "2026-12-16",
-     "reportType": "Initial",
+     "postedTime": "15:00:00",
+     "postedUtc": "2026-12-17T21:00:00Z",
+     "publishDate": "2026-12-17",
+     "reportType": "Game Day",
      "startUtc": "2026-12-17T23:00:00Z",
      "time": "17:00:00",
      "tz": "CT"
@@ -249,7 +249,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "0c6db489993ad9ad",
- "fetchedUtc": "2026-12-17T11:58:25Z",
+ "contentHash": "986b796551a82458",
+ "fetchedUtc": "2026-12-17T21:59:08Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
