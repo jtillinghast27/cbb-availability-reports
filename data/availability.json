@@ -584,6 +584,22 @@
      "startUtc": "2026-12-19T01:00:00Z",
      "time": "19:00:00",
      "tz": "CT"
+    },
+    {
+     "away": "Murray State",
+     "date": "2026-12-19",
+     "gameId": "10004103",
+     "home": "Indiana State",
+     "location": "Terre Haute, IN",
+     "neutral": false,
+     "players": [],
+     "postedTime": "20:00:00",
+     "postedUtc": "2026-12-19T02:00:00Z",
+     "publishDate": "2026-12-18",
+     "reportType": "Report Pending",
+     "startUtc": "2026-12-19T18:00:00Z",
+     "time": "12:00:00",
+     "tz": "CT"
     }
    ],
    "sourceUrl": "https://mvc-sports.com/sports/2025/12/27/MBB_1227251036.aspx"
@@ -593,7 +609,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "f7323efab5ac11a7",
- "fetchedUtc": "2026-12-18T05:08:58Z",
+ "contentHash": "3e97ed429922e2b0",
+ "fetchedUtc": "2026-12-18T11:29:14Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
