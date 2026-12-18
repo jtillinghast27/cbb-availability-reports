@@ -216,11 +216,180 @@
      "home": "Southern Illinois",
      "location": "Carbondale, IL",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "Redek Born",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "1",
+       "player": "Greyson Uelmen",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "2",
+       "player": "Geon Hutchins",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "3",
+       "player": "Tate McCubbin",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "5",
+       "player": "Jaydon Kimbrough",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "7",
+       "player": "Jules Isebaert",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "8",
+       "player": "Carson Vis",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "9",
+       "player": "Levi Valdo",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "15",
+       "player": "Cade Courbat",
+       "status": "Out",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "22",
+       "player": "Kyle Pock",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "24",
+       "player": "Jalen Wilson",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "31",
+       "player": "Isaiah Johnson-Arigu",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "32",
+       "player": "Will Gerdes",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "35",
+       "player": "Ian Smikle",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "0",
+       "player": "Jeremiah Jackson",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "1",
+       "player": "Jalen Haynes",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "4",
+       "player": "Daniel Pauliukonis",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "5",
+       "player": "Pietro Ranieri",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "10",
+       "player": "Damien Mayo",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "14",
+       "player": "Luke Walsh",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "21",
+       "player": "Caden Hawkins",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "23",
+       "player": "Jaxson Fugate",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "24",
+       "player": "Luke Susko",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "30",
+       "player": "Donovan Hill",
+       "status": "Out",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "33",
+       "player": "Jaheem Webber",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "35",
+       "player": "Max Pikaar",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "50",
+       "player": "Ty Laur",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "88",
+       "player": "Brock McClure",
+       "status": "Available",
+       "team": "Southern Illinois"
+      }
+     ],
      "postedTime": "21:00:00",
      "postedUtc": "2026-12-18T03:00:00Z",
      "publishDate": "2026-12-17",
-     "reportType": "Report Pending",
+     "reportType": "Initial",
      "startUtc": "2026-12-19T01:00:00Z",
      "time": "19:00:00",
      "tz": "CT"
@@ -232,11 +401,186 @@
      "home": "Bradley",
      "location": "Peoria, IL",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "Ethan Sage",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "1",
+       "player": "Matthew Zobrist",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "2",
+       "player": "Jack Smiley",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "3",
+       "player": "Isaiah West",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "4",
+       "player": "Aleksa Ristic",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "5",
+       "player": "Eoin Dillon",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "8",
+       "player": "Eli Brown",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "9",
+       "player": "Vincent Neugebauer",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "10",
+       "player": "Jabez Jenkins",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "11",
+       "player": "Kayden Fish",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "13",
+       "player": "Cooper Haynes",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "22",
+       "player": "Cooper Knowles",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "23",
+       "player": "Charlie Gersmehl",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "33",
+       "player": "Graydon Lemke",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "0",
+       "player": "Noah Williams",
+       "status": "Available",
+       "team": "Bradley"
+      },
+      {
+       "number": "1",
+       "player": "Dietrich Richardson",
+       "status": "Questionable",
+       "team": "Bradley"
+      },
+      {
+       "number": "2",
+       "player": "Kyle Grill",
+       "status": "Available",
+       "team": "Bradley"
+      },
+      {
+       "number": "3",
+       "player": "Xander Alarie",
+       "status": "Available",
+       "team": "Bradley"
+      },
+      {
+       "number": "4",
+       "player": "Ben Thornbrue",
+       "status": "Available",
+       "team": "Bradley"
+      },
+      {
+       "number": "5",
+       "player": "Jackson Seastrunk",
+       "status": "Available",
+       "team": "Bradley"
+      },
+      {
+       "number": "6",
+       "player": "Max Gaspa",
+       "status": "Available",
+       "team": "Bradley"
+      },
+      {
+       "number": "8",
+       "player": "Dimitrije Pavlovic",
+       "status": "Available",
+       "team": "Bradley"
+      },
+      {
+       "number": "10",
+       "player": "Timoty van der Knaap",
+       "status": "Available",
+       "team": "Bradley"
+      },
+      {
+       "number": "17",
+       "player": "Gustavo Guimaraes",
+       "status": "Available",
+       "team": "Bradley"
+      },
+      {
+       "number": "19",
+       "player": "Josh Ibukunoluwa",
+       "status": "Available",
+       "team": "Bradley"
+      },
+      {
+       "number": "20",
+       "player": "Trevon Payton",
+       "status": "Available",
+       "team": "Bradley"
+      },
+      {
+       "number": "23",
+       "player": "Gus Rugaard",
+       "status": "Available",
+       "team": "Bradley"
+      },
+      {
+       "number": "24",
+       "player": "Race Kowalczyk",
+       "status": "Exempt",
+       "team": "Bradley"
+      },
+      {
+       "number": "77",
+       "player": "Georgi Gerganov",
+       "status": "Out",
+       "team": "Bradley"
+      }
+     ],
      "postedTime": "21:00:00",
      "postedUtc": "2026-12-18T03:00:00Z",
      "publishDate": "2026-12-17",
-     "reportType": "Report Pending",
+     "reportType": "Initial",
      "startUtc": "2026-12-19T01:00:00Z",
      "time": "19:00:00",
      "tz": "CT"
@@ -249,7 +593,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "986b796551a82458",
- "fetchedUtc": "2026-12-17T21:59:08Z",
+ "contentHash": "f7323efab5ac11a7",
+ "fetchedUtc": "2026-12-18T05:08:58Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
