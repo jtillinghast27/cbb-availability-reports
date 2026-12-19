@@ -15,7 +15,7 @@
     {
      "away": "Northern Iowa",
      "date": "2026-12-18",
-     "gameId": "10004094",
+     "gameId": "10004095",
      "home": "Southern Illinois",
      "location": "Carbondale, IL",
      "neutral": false,
@@ -189,10 +189,10 @@
        "team": "Southern Illinois"
       }
      ],
-     "postedTime": "21:00:00",
-     "postedUtc": "2026-12-18T03:00:00Z",
-     "publishDate": "2026-12-17",
-     "reportType": "Initial",
+     "postedTime": "17:00:00",
+     "postedUtc": "2026-12-18T23:00:00Z",
+     "publishDate": "2026-12-18",
+     "reportType": "Game Day",
      "startUtc": "2026-12-19T01:00:00Z",
      "time": "19:00:00",
      "tz": "CT"
@@ -200,7 +200,7 @@
     {
      "away": "Belmont",
      "date": "2026-12-18",
-     "gameId": "10004096",
+     "gameId": "10004097",
      "home": "Bradley",
      "location": "Peoria, IL",
      "neutral": false,
@@ -298,7 +298,7 @@
       {
        "number": "1",
        "player": "Dietrich Richardson",
-       "status": "Questionable",
+       "status": "Out",
        "team": "Bradley"
       },
       {
@@ -380,10 +380,10 @@
        "team": "Bradley"
       }
      ],
-     "postedTime": "21:00:00",
-     "postedUtc": "2026-12-18T03:00:00Z",
-     "publishDate": "2026-12-17",
-     "reportType": "Initial",
+     "postedTime": "17:00:00",
+     "postedUtc": "2026-12-18T23:00:00Z",
+     "publishDate": "2026-12-18",
+     "reportType": "Game Day",
      "startUtc": "2026-12-19T01:00:00Z",
      "time": "19:00:00",
      "tz": "CT"
@@ -412,7 +412,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "0da8609e2f56f185",
- "fetchedUtc": "2026-12-18T21:53:10Z",
+ "contentHash": "eacbda41341e7d50",
+ "fetchedUtc": "2026-12-19T01:13:28Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
