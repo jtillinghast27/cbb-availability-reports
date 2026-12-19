@@ -395,11 +395,198 @@
      "home": "Indiana State",
      "location": "Terre Haute, IN",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "Kaden Magwood",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "2",
+       "player": "Mathis Courbon",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "4",
+       "player": "Mark Padjen",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "6",
+       "player": "Christian Jones",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "7",
+       "player": "Ben Shtolzberg",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "8",
+       "player": "Talis Soulhac",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "9",
+       "player": "Pavle Nikolic",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "11",
+       "player": "Brigham Rogers",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "13",
+       "player": "Navon Shabazz",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "14",
+       "player": "Lachlan Crate",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "16",
+       "player": "Jonas Boulefaa",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "23",
+       "player": "Shon Tupuola",
+       "status": "Out",
+       "team": "Murray State"
+      },
+      {
+       "number": "25",
+       "player": "Dillon Butler",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "34",
+       "player": "Brayden Shorter",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "77",
+       "player": "Roman Domon",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "0",
+       "player": "DeShawn Denson",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "1",
+       "player": "EJ McQuillan",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "2",
+       "player": "Meechie White",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "3",
+       "player": "EJ Hazelett",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "5",
+       "player": "Chance Puryear",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "7",
+       "player": "Karmani Gregory",
+       "status": "Out",
+       "team": "Indiana State"
+      },
+      {
+       "number": "9",
+       "player": "Duce Paschal",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "11",
+       "player": "Kingston Land",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "12",
+       "player": "Greyson Pritzl",
+       "status": "Out",
+       "team": "Indiana State"
+      },
+      {
+       "number": "13",
+       "player": "Maguire Mitchell",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "15",
+       "player": "Aleksa Vlajic",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "21",
+       "player": "Martin Kaupanger",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "23",
+       "player": "Ian Thomas",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "32",
+       "player": "Kade Speckman",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "35",
+       "player": "Jackson Cooper",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "45",
+       "player": "Alessio Calamita",
+       "status": "Available",
+       "team": "Indiana State"
+      }
+     ],
      "postedTime": "20:00:00",
      "postedUtc": "2026-12-19T02:00:00Z",
      "publishDate": "2026-12-18",
-     "reportType": "Report Pending",
+     "reportType": "Initial",
      "startUtc": "2026-12-19T18:00:00Z",
      "time": "12:00:00",
      "tz": "CT"
@@ -412,7 +599,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "eacbda41341e7d50",
- "fetchedUtc": "2026-12-19T01:13:28Z",
+ "contentHash": "50aff6c4072635f4",
+ "fetchedUtc": "2026-12-19T04:59:20Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
