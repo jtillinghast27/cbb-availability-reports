@@ -19,11 +19,180 @@
      "home": "Drake",
      "location": "Des Moines, IA",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "Jeremiah Jackson",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "1",
+       "player": "Jalen Haynes",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "4",
+       "player": "Daniel Pauliukonis",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "5",
+       "player": "Pietro Ranieri",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "10",
+       "player": "Damien Mayo",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "14",
+       "player": "Luke Walsh",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "21",
+       "player": "Caden Hawkins",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "23",
+       "player": "Jaxson Fugate",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "24",
+       "player": "Luke Susko",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "30",
+       "player": "Donovan Hill",
+       "status": "Out",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "33",
+       "player": "Jaheem Webber",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "35",
+       "player": "Max Pikaar",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "50",
+       "player": "Ty Laur",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "88",
+       "player": "Brock McClure",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "0",
+       "player": "Dothan Ijadimbola",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "1",
+       "player": "Owen Larson",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "2",
+       "player": "Griffen Goodbary",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "3",
+       "player": "Dre Kindell",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "4",
+       "player": "Jon Carroll",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "6",
+       "player": "Justin Burns",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "7",
+       "player": "Gio Quiles",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "10",
+       "player": "Eli Shetlar",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "11",
+       "player": "LJ Rush",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "13",
+       "player": "Mason Matulis",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "20",
+       "player": "Bryson Bahl",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "21",
+       "player": "Andrew Alia",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "22",
+       "player": "Miles Flemons",
+       "status": "Out",
+       "team": "Drake"
+      },
+      {
+       "number": "32",
+       "player": "Gabe Oldham",
+       "status": "Available",
+       "team": "Drake"
+      }
+     ],
      "postedTime": "21:00:00",
      "postedUtc": "2026-12-22T03:00:00Z",
      "publishDate": "2026-12-21",
-     "reportType": "Report Pending",
+     "reportType": "Initial",
      "startUtc": "2026-12-23T00:00:00Z",
      "time": "18:00:00",
      "tz": "CT"
@@ -35,11 +204,198 @@
      "home": "Valparaiso",
      "location": "Valparaiso, IN",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "Bryce Quinet",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "1",
+       "player": "Makuei Riek",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "3",
+       "player": "Rafayel Masumyan",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "4",
+       "player": "Luke Ellspermann",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "5",
+       "player": "Junior Kemm",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "6",
+       "player": "David Nejezchleb",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "7",
+       "player": "Yannick Pinas",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "8",
+       "player": "Jake Genschaw",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "9",
+       "player": "Max Langenfeld",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "13",
+       "player": "James Dyson-Merwe",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "23",
+       "player": "AJ Casey",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "24",
+       "player": "Caden Symons",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "32",
+       "player": "Bryce Renn",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "33",
+       "player": "Aaron Gutman",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "96",
+       "player": "Gustav Winther",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "0",
+       "player": "Rajan Roberts",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "1",
+       "player": "Justus McNair",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "2",
+       "player": "Rakim Chaney",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "3",
+       "player": "Dylan Moles",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "4",
+       "player": "Bruno Alocen",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "5",
+       "player": "Camden Webster",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "7",
+       "player": "JT Pettigrew",
+       "status": "Questionable",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "10",
+       "player": "Justin Curry",
+       "status": "Out",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "11",
+       "player": "George Richardson",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "12",
+       "player": "Kai Yu",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "13",
+       "player": "Carter Hopoi",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "14",
+       "player": "Hudson Scroggins",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "15",
+       "player": "Kobe Walker",
+       "status": "Questionable",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "23",
+       "player": "Terron Garrett",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "32",
+       "player": "Nick Lombardi",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "44",
+       "player": "Sader Servilus",
+       "status": "Available",
+       "team": "Valparaiso"
+      }
+     ],
      "postedTime": "21:00:00",
      "postedUtc": "2026-12-22T03:00:00Z",
      "publishDate": "2026-12-21",
-     "reportType": "Report Pending",
+     "reportType": "Initial",
      "startUtc": "2026-12-23T02:00:00Z",
      "time": "20:00:00",
      "tz": "CT"
@@ -434,7 +790,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "b02452bdb7a5e6ae",
- "fetchedUtc": "2026-12-22T00:25:58Z",
+ "contentHash": "4299a6c99cf2a02b",
+ "fetchedUtc": "2026-12-22T06:37:31Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
