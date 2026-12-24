@@ -1,0 +1,37 @@
+name: Sportsbook Review 2nd-half lines
+# Public Sportsbook Review 2nd-half odds pages (spread / total / money line, opening and latest line per book)
+# for men's college basketball, saved on branch `sbr-2h` as sbr2h/<date>.json (history kept; the site keeps only
+# about a week). For the CBB model's 2H LIVE study (owner, Dec 24 2026). Public data only; no credentials.
+on:
+  schedule:
+    # 3:35 AM Arizona (UTC-7): yesterday's games are final and their latest 2H line is the last one posted
+    - cron: '35 10 * * *'
+  workflow_dispatch:
+    inputs:
+      dates:
+        description: 'YYYY-MM-DD dates separated by spaces (blank = the last 3 days)'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: sbr-2h
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore saved days
+        run: |
+          git fetch -q --depth 1 origin sbr-2h && git checkout -q origin/sbr-2h -- sbr2h 2>/dev/null || true
+          git reset -q
+      - run: python3 scripts/sbr_2h.py ${{ github.event.inputs.dates }}
+      - name: Publish (history kept)
+        run: |
+          [ -d sbr2h ] || { echo "nothing saved"; exit 0; }
+          tmp=$(mktemp -d); cp -r sbr2h "$tmp/"; cd "$tmp"
+          git init -q -b sbr-2h && git add sbr2h
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "SBR 2H lines $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" sbr-2h
