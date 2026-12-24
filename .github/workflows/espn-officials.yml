@@ -1,0 +1,35 @@
+name: ESPN referee crews (history)
+# One-off / on-demand: referee crews of past men's D1 games from ESPN's public game summaries, saved on branch
+# `espn-officials` as officials/<season>.tsv, for the CBB model's 2H LIVE study (owner, Dec 24 2026).
+# Public data only; no credentials. Manual runs only (no schedule).
+on:
+  workflow_dispatch:
+    inputs:
+      seasons:
+        description: 'Seasons separated by spaces (files in data/officials_ids)'
+        required: true
+        default: '2027 2026 2025 2024 2023 2022 2020'
+permissions:
+  contents: write
+concurrency:
+  group: espn-officials
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore saved crews
+        run: |
+          git fetch -q --depth 1 origin espn-officials && git checkout -q origin/espn-officials -- officials 2>/dev/null || true
+          git reset -q
+      - name: Fetch (publishes after each season)
+        run: |
+          for s in ${{ github.event.inputs.seasons }}; do
+            python3 scripts/espn_officials.py "$s"
+            tmp=$(mktemp -d); cp -r officials "$tmp/"; ( cd "$tmp"
+              git init -q -b espn-officials && git add officials
+              git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "ESPN referee crews $(date -u +%Y-%m-%dT%H:%MZ)"
+              git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" espn-officials )
+          done
