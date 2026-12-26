@@ -30,7 +30,7 @@ jobs:
       - run: python3 scripts/espn_games.py ${{ github.event.inputs.dates }}
       - name: Keep the last 4 days and publish
         run: |
-          keep=$(for i in 0 1 2 3; do date -u -d "-7 hours -$i days" +%Y%m%d; done)
+          keep="$(for i in 0 1 2 3; do date -u -d "-7 hours -$i days" +%Y%m%d; done) $(for i in 1 2; do date -u -d "-7 hours +$i days" +%Y%m%d; done)"
           for d in games/*/; do b=$(basename "$d"); echo "$keep ${{ github.event.inputs.dates }}" | grep -qw "$b" || rm -rf "$d"; done
           tmp=$(mktemp -d); cp -r games "$tmp/"; cd "$tmp"
           git init -q -b espn-games && git add games

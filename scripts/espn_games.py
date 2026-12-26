@@ -21,6 +21,16 @@ def get(url, tries=3):
 az = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-7)))
 dates = sys.argv[1:] or [(az - datetime.timedelta(days=1)).strftime('%Y%m%d'), az.strftime('%Y%m%d')]
 new = 0
+# Dec 26 (owner, tournament pairings): also save the scoreboards (no game files) for the next 2 days, so the model sees next-round
+# events with one team filled in as soon as ESPN fills the slot
+ahead = [(az + datetime.timedelta(days=i)).strftime('%Y%m%d') for i in (1, 2)] if not sys.argv[1:] else []
+for d in ahead:
+    try:
+        sb = get(SB.format(d)); dd = OUT / d; dd.mkdir(parents=True, exist_ok=True)
+        (dd / '_scoreboard.json.gz').write_bytes(gzip.compress(json.dumps(sb, separators=(',', ':')).encode()))
+        print(d, 'scoreboard only, events', len(sb.get('events', [])))
+    except Exception as e:
+        print(d, 'scoreboard failed', e)
 for d in dates:
     sb = get(SB.format(d)); dd = OUT / d; dd.mkdir(parents=True, exist_ok=True)
     (dd / '_scoreboard.json.gz').write_bytes(gzip.compress(json.dumps(sb, separators=(',', ':')).encode()))
