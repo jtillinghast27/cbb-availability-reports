@@ -1,0 +1,41 @@
+name: Action Network live lines (in-game)
+# Public Action Network in-game lines with the game clock and score for men's college basketball, saved on branch
+# `an-live` as anlive/<date>.jsonl (today) and anlive/<date>.jsonl.gz (earlier days; history kept). For the CBB model's
+# live-betting study (owner Dec 28 2026 "build it"). Each run polls every 60 s for ~4.5 min; runs start every 5 minutes.
+# Public data only; no credentials. Public repo = free Actions minutes.
+on:
+  schedule:
+    # every 5 minutes, 9:00 AM - 2:55 AM Arizona (UTC-7) = 16:00-09:55 UTC
+    - cron: '*/5 16-23 * * *'
+    - cron: '*/5 0-9 * * *'
+  workflow_dispatch:
+    inputs:
+      seconds:
+        description: 'how long this run polls (seconds)'
+        required: false
+        default: '270'
+permissions:
+  contents: write
+concurrency:
+  group: an-live
+  cancel-in-progress: false
+jobs:
+  poll:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore saved days
+        run: |
+          git fetch -q --depth 1 origin an-live && git checkout -q origin/an-live -- anlive 2>/dev/null || true
+          git reset -q
+      - run: python3 scripts/an_live.py ${{ github.event.inputs.seconds || '270' }} 60
+      - name: Publish (history kept)
+        run: |
+          [ -d anlive ] || { echo "nothing saved"; exit 0; }
+          today=$(date -u -d "-7 hours" +%Y%m%d); yday=$(date -u -d "-31 hours" +%Y%m%d)
+          for f in anlive/*.jsonl; do [ -e "$f" ] || continue; b=$(basename "$f" .jsonl); [ "$b" = "$today" ] || [ "$b" = "$yday" ] || gzip -f "$f"; done
+          tmp=$(mktemp -d); cp -r anlive "$tmp/"; cd "$tmp"
+          git init -q -b an-live && git add anlive
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Action Network live lines $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" an-live
