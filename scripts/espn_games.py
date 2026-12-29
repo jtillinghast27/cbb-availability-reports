@@ -39,9 +39,18 @@ for d in dates:
         if not st.get('completed') or st.get('name') not in ('STATUS_FINAL', 'STATUS_FINAL_OT'):
             continue
         f = dd / f"{ev['id']}.json.gz"
-        if f.exists(): continue
+        def _final(x):
+            try: return x['header']['competitions'][0]['status']['type']['name'] in ('STATUS_FINAL', 'STATUS_FINAL_OT')
+            except Exception: return False
+        if f.exists():
+            try:
+                if _final(json.loads(gzip.decompress(f.read_bytes()))): continue
+            except Exception: pass   # unreadable file: fetch again
+            # Dec 29: the scoreboard can say final while the game summary still says in progress (Cornell @ Washington Dec 28 was
+            # saved mid-game and never refreshed); such a file is fetched again until its own status is final
         s = get(SUM.format(ev['id']))
         if not (s.get('boxscore') or {}).get('players'): continue   # box score not posted yet; try next run
+        if not _final(s): continue   # summary not final yet; try next run
         f.write_bytes(gzip.compress(json.dumps(s, separators=(',', ':')).encode())); new += 1
         time.sleep(0.3)
     print(d, 'events', len(sb.get('events', [])), 'saved', len(list(dd.glob('4*.json.gz'))))
