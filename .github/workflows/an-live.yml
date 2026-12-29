@@ -1,41 +1,51 @@
 name: Action Network live lines (in-game)
 # Public Action Network in-game lines with the game clock and score for men's college basketball, saved on branch
 # `an-live` as anlive/<date>.jsonl (today) and anlive/<date>.jsonl.gz (earlier days; history kept). For the CBB model's
-# live-betting study (owner Dec 28 2026 "build it"). Each run polls every 60 s for ~4.5 min; runs start every 5 minutes.
+# live-betting study (owner Dec 28 2026 "build it"). Polls every 60 s and saves every ~5 min.
+# Dec 28 10:45 PM AZ: GitHub ran the */5 schedule only twice in 5 hours, so a run now LOOPS (5-min slots, publish after each)
+# for up to 5 h 40 min and then starts the next run itself (workflow_dispatch), 9:00 AM - 2:55 AM Arizona. The hourly
+# schedule below is only a restart backstop (the concurrency group keeps one run at a time).
 # Public data only; no credentials. Public repo = free Actions minutes.
 on:
   schedule:
-    # every 5 minutes, 9:00 AM - 2:55 AM Arizona (UTC-7) = 16:00-09:55 UTC
-    - cron: '*/5 16-23 * * *'
-    - cron: '*/5 0-9 * * *'
+    - cron: '7 16-23 * * *'
+    - cron: '7 0-9 * * *'
   workflow_dispatch:
     inputs:
       seconds:
-        description: 'how long this run polls (seconds)'
+        description: "'loop' (default: 5-min slots until 2:55 AM AZ, then the next run) or seconds for one test slot"
         required: false
-        default: '270'
+        default: 'loop'
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: an-live
   cancel-in-progress: false
 jobs:
   poll:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - name: Restore saved days
         run: |
           git fetch -q --depth 1 origin an-live && git checkout -q origin/an-live -- anlive 2>/dev/null || true
           git reset -q
-      - run: python3 scripts/an_live.py ${{ github.event.inputs.seconds || '270' }} 60
-      - name: Publish (history kept)
+      - name: Poll and publish in 5-minute slots (until 2:55 AM AZ or 5 h 40 min)
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          [ -d anlive ] || { echo "nothing saved"; exit 0; }
-          today=$(date -u -d "-7 hours" +%Y%m%d); yday=$(date -u -d "-31 hours" +%Y%m%d)
-          for f in anlive/*.jsonl; do [ -e "$f" ] || continue; b=$(basename "$f" .jsonl); [ "$b" = "$today" ] || [ "$b" = "$yday" ] || gzip -f "$f"; done
-          tmp=$(mktemp -d); cp -r anlive "$tmp/"; cd "$tmp"
-          git init -q -b an-live && git add anlive
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Action Network live lines $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" an-live
+          set +e
+          t0=$(date +%s); once="${{ github.event.inputs.seconds }}"
+          inwin(){ h=$(date -u -d "-7 hours" +%H); m=$(date -u -d "-7 hours" +%M); [ "$h" -ge 9 ] || [ "$h" -lt 2 ] || { [ "$h" -eq 2 ] && [ "$m" -le 55 ]; }; }
+          publish(){
+            [ -d anlive ] || return 0
+            today=$(date -u -d "-7 hours" +%Y%m%d); yday=$(date -u -d "-31 hours" +%Y%m%d)
+            for f in anlive/*.jsonl; do [ -e "$f" ] || continue; b=$(basename "$f" .jsonl); [ "$b" = "$today" ] || [ "$b" = "$yday" ] || gzip -f "$f"; done
+            tmp=$(mktemp -d); cp -r anlive "$tmp/"; ( cd "$tmp" && git init -q -b an-live && git add anlive && \
+              git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Action Network live lines $(date -u +%Y-%m-%dT%H:%MZ)" && \
+              git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" an-live ); rm -rf "$tmp"; }
+          if [ -n "$once" ] && [ "$once" != "loop" ]; then python3 scripts/an_live.py "$once" 60; publish; exit 0; fi
+          while inwin && [ $(( $(date +%s) - t0 )) -lt 20400 ]; do python3 scripts/an_live.py 270 60; publish; done
+          if inwin; then gh workflow run an-live.yml --repo "${{ github.repository }}" -f seconds=loop && echo "next run started"; fi
