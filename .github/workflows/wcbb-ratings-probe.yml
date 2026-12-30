@@ -1,0 +1,17 @@
+name: Women's prediction pages (manual look)
+# Manual only. Reads a handful of public pages once and saves them on branch `wcbb-probe`. No credentials.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/wcbb_ratings_probe.py
+      - run: |
+          tmp=$(mktemp -d); cp -r wprobe "$tmp/"; cd "$tmp"; git init -q -b wcbb-probe; git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm probe
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" wcbb-probe
