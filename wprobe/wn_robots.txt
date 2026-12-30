@@ -1,0 +1,11 @@
+200
+User-agent: ExaSearchBot
+Disallow: /
+
+User-agent: ExaSearchBot-Images
+Disallow: /
+
+User-agent: *
+Allow: / 
+
+Sitemap: https://www.warrennolan.com/sitemap/sitemap-index.xml
