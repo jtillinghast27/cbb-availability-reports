@@ -1,0 +1,48 @@
+name: Women's lines (BetMGM, pre-game)
+# Public pre-game women's college basketball lines and finals, saved on branch `wcbb-lines` as wlines/<date>.jsonl
+# (change-only rows), for a personal women's sheet (owner Dec 30 2026). Same loop pattern as an-live.yml: one run polls
+# every 5 minutes for up to 5 h 40 min and starts the next run itself, 4:00 AM - 11:55 PM Arizona. The schedule is only a
+# restart backstop. Public data only; no credentials. Public repo = free Actions minutes.
+on:
+  schedule:
+    - cron: '23 11-23 * * *'
+    - cron: '23 0-6 * * *'
+  workflow_dispatch:
+    inputs:
+      seconds:
+        description: "'loop' (default) or 'once' for one poll"
+        required: false
+        default: 'loop'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: wcbb-lines
+  cancel-in-progress: false
+jobs:
+  poll:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore saved days
+        run: |
+          git fetch -q --depth 1 origin wcbb-lines && git checkout -q origin/wcbb-lines -- wlines 2>/dev/null || true
+          git reset -q
+      - name: Poll and publish when something changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ONCE: ${{ github.event.inputs.seconds }}
+        run: |
+          set +e
+          t0=$(date +%s); last=""
+          inwin(){ h=$(date -u -d "-7 hours" +%H); [ "$h" -ge 4 ]; }
+          publish(){
+            [ -d wlines ] || return 0
+            sum=$(cat wlines/* | sha1sum); [ "$sum" = "$last" ] && return 0
+            tmp=$(mktemp -d); cp -r wlines "$tmp/"; ( cd "$tmp" && git init -q -b wcbb-lines && git add wlines && \
+              git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Women's lines $(date -u +%Y-%m-%dT%H:%MZ)" && \
+              git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" wcbb-lines ) && last="$sum"; rm -rf "$tmp"; }
+          if [ "$ONCE" = "once" ]; then python3 scripts/wcbb_lines.py 10 300; publish; exit 0; fi
+          while inwin && [ $(( $(date +%s) - t0 )) -lt 20400 ]; do python3 scripts/wcbb_lines.py 10 300; publish; sleep 290; done
+          if inwin; then gh workflow run wcbb-lines.yml --repo "${{ github.repository }}" -f seconds=loop && echo "next run started"; fi

@@ -18,3 +18,9 @@ Missouri Valley conferences publish on their own websites, and saves the listed 
 - `scripts/torvik_team.py` saves Torvik's public 2027 team ratings (`barttorvik.com/2027_team_results.json`) as
   `data/torvik_team_2027.txt` (one `team|record|adjoe|adjde|tempo` entry per team) for the sheet's morning model run.
 - `.github/workflows/torvik.yml` runs it at 4:40 AM Arizona and on request, and commits only when the ratings change.
+
+## Women's pre-game lines
+- `scripts/wcbb_lines.py` saves public women's Division I pre-game lines, finals, Torvik's public women's projections
+  (one request a day) and the time referee crews are first listed.
+- `.github/workflows/wcbb-lines.yml` polls every 5 minutes from 4 AM to midnight Arizona and publishes to branch `wcbb-lines`
+  only when something changed.
