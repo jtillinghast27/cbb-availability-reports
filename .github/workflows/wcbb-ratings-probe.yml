@@ -19,7 +19,7 @@ jobs:
         run: |
           python3 -m pip install -q --disable-pip-version-check playwright==1.58.0
           python3 -m playwright install --with-deps chromium > /dev/null
-          mkdir -p wprobe; python3 scripts/wcbb_reports_probe.py | tee wprobe/reports.txt
+          mkdir -p wprobe; python3 scripts/wcbb_reports.py read SEC ACC B10 B12 BE | tee wprobe/reports.txt; cp wlines/reports* wprobe/
       - if: github.event.inputs.mode != 'reports'
         run: python3 scripts/wcbb_ratings_probe.py ${{ github.event.inputs.mode }}
       - run: |
