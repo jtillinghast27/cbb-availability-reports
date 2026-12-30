@@ -33,3 +33,17 @@ if mode == 'bpi':
             f.write('\t'.join('' if v is None else str(v) for v in r) + '\n'); bad = bad + 1 if r[1] != 200 else 0
             if bad > 200: print('stopping: refused or missing', k); break
             if k % 1000 == 0: print(k, round(time.time() - t0), flush=True)
+if mode == 'wn':
+    import datetime
+    f = open(OUT / 'wn.tsv', 'w'); n = 0
+    for y, a, b in ((2027, '2026-11-12', '2026-12-29'), (2026, '2025-11-12', '2026-04-05'), (2025, '2024-11-12', '2025-04-06')):
+        d = datetime.date.fromisoformat(a)
+        while d <= datetime.date.fromisoformat(b):
+            s, t = get(f'https://www.warrennolan.com/basketballw/{y}/predict-winners?date={d}'); k = 0
+            if s in (403, 429): print('refused, stopping', d, s); sys.exit(0)
+            for x in t.split('class="predict-winner-box-x')[1:]:
+                g = lambda p: (re.findall(p, x) or [''])[0]
+                T = re.findall(r'schedule/([^"]+)"', x); p = re.findall(r'pred-col" style="font-weight:700;">([\d.]*)<', x); r = re.findall(r'class="rhe runs">(\d*)<', x); v = re.findall(r'pred-val">([^<]*)<', x); w = re.findall(r'lwp-val-1"> ?([\d.]+)%', x)
+                if len(T) >= 2 and len(p) == 2: f.write('\t'.join([str(d), T[0], T[1], *p, *(r + ['', ''])[:2], *(v + ['', ''])[:2], *(w + [''])[:1]]) + '\n'); k += 1
+            n += k; d += datetime.timedelta(days=1); time.sleep(4)
+        print(y, n, flush=True)
