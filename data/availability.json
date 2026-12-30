@@ -1,7 +1,120 @@
 {
  "conferences": {
   "A10": {
-   "games": [],
+   "games": [
+    {
+     "away": "La Salle",
+     "date": "2026-12-30",
+     "gameId": "10004324",
+     "home": "Dayton",
+     "location": "Dayton, OH",
+     "neutral": false,
+     "players": [],
+     "postedTime": "16:15:00",
+     "postedUtc": "2026-12-30T21:15:00Z",
+     "publishDate": "2026-12-30",
+     "reportType": "Report Pending",
+     "startUtc": "2026-12-31T00:00:00Z",
+     "time": "19:00:00",
+     "tz": "ET"
+    },
+    {
+     "away": "Rhode Island",
+     "date": "2026-12-30",
+     "gameId": "10004328",
+     "home": "Saint Joseph's",
+     "location": null,
+     "neutral": false,
+     "players": [],
+     "postedTime": "16:15:00",
+     "postedUtc": "2026-12-30T21:15:00Z",
+     "publishDate": "2026-12-30",
+     "reportType": "Report Pending",
+     "startUtc": "2026-12-31T00:00:00Z",
+     "time": "19:00:00",
+     "tz": "ET"
+    },
+    {
+     "away": "Davidson",
+     "date": "2026-12-30",
+     "gameId": "10004333",
+     "home": "Duquesne",
+     "location": "Pittsburgh, PA",
+     "neutral": false,
+     "players": [],
+     "postedTime": "16:15:00",
+     "postedUtc": "2026-12-30T21:15:00Z",
+     "publishDate": "2026-12-30",
+     "reportType": "Report Pending",
+     "startUtc": "2026-12-31T00:00:00Z",
+     "time": "19:00:00",
+     "tz": "ET"
+    },
+    {
+     "away": "Saint Louis",
+     "date": "2026-12-30",
+     "gameId": "10004336",
+     "home": "Fordham",
+     "location": "Bronx, NY",
+     "neutral": false,
+     "players": [],
+     "postedTime": "16:15:00",
+     "postedUtc": "2026-12-30T21:15:00Z",
+     "publishDate": "2026-12-30",
+     "reportType": "Report Pending",
+     "startUtc": "2026-12-31T00:00:00Z",
+     "time": "19:00:00",
+     "tz": "ET"
+    },
+    {
+     "away": "Richmond",
+     "date": "2026-12-30",
+     "gameId": "10004337",
+     "home": "George Mason",
+     "location": "Fairfax, VA",
+     "neutral": false,
+     "players": [],
+     "postedTime": "16:15:00",
+     "postedUtc": "2026-12-30T21:15:00Z",
+     "publishDate": "2026-12-30",
+     "reportType": "Report Pending",
+     "startUtc": "2026-12-31T00:00:00Z",
+     "time": "19:00:00",
+     "tz": "ET"
+    },
+    {
+     "away": "VCU",
+     "date": "2026-12-30",
+     "gameId": "10004351",
+     "home": "St. Bonaventure",
+     "location": "St. Bonaventure, NY",
+     "neutral": false,
+     "players": [],
+     "postedTime": "17:15:00",
+     "postedUtc": "2026-12-30T22:15:00Z",
+     "publishDate": "2026-12-30",
+     "reportType": "Report Pending",
+     "startUtc": "2026-12-31T01:00:00Z",
+     "time": "20:00:00",
+     "tz": "ET"
+    },
+    {
+     "away": "George Washington",
+     "date": "2026-12-30",
+     "gameId": "10004618",
+     "home": "Loyola Chicago",
+     "location": "Chicago, IL",
+     "neutral": false,
+     "players": [],
+     "postedTime": "17:15:00",
+     "postedUtc": "2026-12-30T22:15:00Z",
+     "publishDate": "2026-12-30",
+     "reportType": "Report Pending",
+     "startUtc": "2026-12-31T01:00:00Z",
+     "time": "20:00:00",
+     "tz": "ET"
+    }
+   ],
    "sourceUrl": "https://atlantic10.com/sports/2025/12/3/availability-reporting-mbb-current"
   },
   "BigEast": {
@@ -999,7 +1112,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "1a6b087e307c08c9",
- "fetchedUtc": "2026-12-30T00:12:14Z",
+ "contentHash": "5f58cdf697137fea",
+ "fetchedUtc": "2026-12-30T05:12:51Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
