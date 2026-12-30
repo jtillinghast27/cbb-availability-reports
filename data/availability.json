@@ -397,7 +397,7 @@
     {
      "away": "Valparaiso",
      "date": "2026-12-29",
-     "gameId": "10004289",
+     "gameId": "10004290",
      "home": "Bradley",
      "location": "Peoria, IL",
      "neutral": false,
@@ -589,10 +589,10 @@
        "team": "Bradley"
       }
      ],
-     "postedTime": "21:00:00",
-     "postedUtc": "2026-12-29T03:00:00Z",
-     "publishDate": "2026-12-28",
-     "reportType": "Initial",
+     "postedTime": "18:00:00",
+     "postedUtc": "2026-12-30T00:00:00Z",
+     "publishDate": "2026-12-29",
+     "reportType": "Game Day",
      "startUtc": "2026-12-30T02:00:00Z",
      "time": "20:00:00",
      "tz": "CT"
@@ -999,7 +999,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "a908f8c0ffc415a7",
- "fetchedUtc": "2026-12-29T23:12:16Z",
+ "contentHash": "1a6b087e307c08c9",
+ "fetchedUtc": "2026-12-30T00:12:14Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
