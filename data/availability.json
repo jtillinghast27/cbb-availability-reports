@@ -9,11 +9,222 @@
      "home": "Dayton",
      "location": "Dayton, OH",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "Kam Burton",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "2",
+       "player": "Rob Dockery",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "3",
+       "player": "RJ Smith",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "4",
+       "player": "Devin Booker",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "5",
+       "player": "Anthony Finkley",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "7",
+       "player": "Noah Collier",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "8",
+       "player": "Trey Moss",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "10",
+       "player": "Jaden Johnson",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "11",
+       "player": "Vice Zanki",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "12",
+       "player": "Francois Nkoy-Eale",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "13",
+       "player": "Max Lipacis",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "14",
+       "player": "Eunique Rink",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "21",
+       "player": "Breylon Webb",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "23",
+       "player": "Jay Nelson Mboudjika",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "24",
+       "player": "Jerome Brewer",
+       "status": "Out",
+       "team": "La Salle"
+      },
+      {
+       "number": "25",
+       "player": "Bowyn Beatty",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "28",
+       "player": "Arlan Masharaliyev",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "30",
+       "player": "Jamison Lynam",
+       "status": "Available",
+       "team": "La Salle"
+      },
+      {
+       "number": "0",
+       "player": "Evan Dickey",
+       "status": "Available",
+       "team": "Dayton"
+      },
+      {
+       "number": "1",
+       "player": "Malcolm Thomas",
+       "status": "Available",
+       "team": "Dayton"
+      },
+      {
+       "number": "2",
+       "player": "Grant Randall",
+       "status": "Available",
+       "team": "Dayton"
+      },
+      {
+       "number": "3",
+       "player": "Jaiun Simon",
+       "status": "Available",
+       "team": "Dayton"
+      },
+      {
+       "number": "4",
+       "player": "Aiden Derkack",
+       "status": "Available",
+       "team": "Dayton"
+      },
+      {
+       "number": "5",
+       "player": "Tristian Ford",
+       "status": "Available",
+       "team": "Dayton"
+      },
+      {
+       "number": "6",
+       "player": "Landen Joseph",
+       "status": "Out",
+       "team": "Dayton"
+      },
+      {
+       "number": "7",
+       "player": "Zaide Lowery",
+       "status": "Available",
+       "team": "Dayton"
+      },
+      {
+       "number": "8",
+       "player": "Jaron McKie",
+       "status": "Available",
+       "team": "Dayton"
+      },
+      {
+       "number": "9",
+       "player": "Jalen Haynes",
+       "status": "Available",
+       "team": "Dayton"
+      },
+      {
+       "number": "10",
+       "player": "Cody Peck",
+       "status": "Out",
+       "team": "Dayton"
+      },
+      {
+       "number": "11",
+       "player": "Travis Perry",
+       "status": "Available",
+       "team": "Dayton"
+      },
+      {
+       "number": "14",
+       "player": "Julian Washington",
+       "status": "Available",
+       "team": "Dayton"
+      },
+      {
+       "number": "22",
+       "player": "Damon Friery",
+       "status": "Available",
+       "team": "Dayton"
+      },
+      {
+       "number": "25",
+       "player": "Will Maxwell",
+       "status": "Available",
+       "team": "Dayton"
+      },
+      {
+       "number": "29",
+       "player": "Ama\u00ebl L'Etang",
+       "status": "Available",
+       "team": "Dayton"
+      },
+      {
+       "number": "33",
+       "player": "Makai Grant",
+       "status": "Available",
+       "team": "Dayton"
+      }
+     ],
      "postedTime": "16:15:00",
      "postedUtc": "2026-12-30T21:15:00Z",
      "publishDate": "2026-12-30",
-     "reportType": "Report Pending",
+     "reportType": "Game Day",
      "startUtc": "2026-12-31T00:00:00Z",
      "time": "19:00:00",
      "tz": "ET"
@@ -25,11 +236,192 @@
      "home": "Saint Joseph's",
      "location": null,
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "Jahmere Tripp",
+       "status": "Available",
+       "team": "Rhode Island"
+      },
+      {
+       "number": "1",
+       "player": "Jason Fontenet",
+       "status": "Available",
+       "team": "Rhode Island"
+      },
+      {
+       "number": "2",
+       "player": "Jaen Chatman",
+       "status": "Available",
+       "team": "Rhode Island"
+      },
+      {
+       "number": "4",
+       "player": "Dylan Williamson",
+       "status": "Available",
+       "team": "Rhode Island"
+      },
+      {
+       "number": "5",
+       "player": "Jonah Hinton",
+       "status": "Available",
+       "team": "Rhode Island"
+      },
+      {
+       "number": "6",
+       "player": "Steven Sherman",
+       "status": "Available",
+       "team": "Rhode Island"
+      },
+      {
+       "number": "7",
+       "player": "Jalen Harper",
+       "status": "Available",
+       "team": "Rhode Island"
+      },
+      {
+       "number": "9",
+       "player": "Nedas Raupelis",
+       "status": "Available",
+       "team": "Rhode Island"
+      },
+      {
+       "number": "10",
+       "player": "Barrett Loer",
+       "status": "Available",
+       "team": "Rhode Island"
+      },
+      {
+       "number": "11",
+       "player": "Javon Perry",
+       "status": "Available",
+       "team": "Rhode Island"
+      },
+      {
+       "number": "13",
+       "player": "Jaymien Aponte",
+       "status": "Available",
+       "team": "Rhode Island"
+      },
+      {
+       "number": "14",
+       "player": "Tim Martin",
+       "status": "Available",
+       "team": "Rhode Island"
+      },
+      {
+       "number": "31",
+       "player": "Dashiell Mabilon",
+       "status": "Available",
+       "team": "Rhode Island"
+      },
+      {
+       "number": "35",
+       "player": "Mouhamed Sow",
+       "status": "Available",
+       "team": "Rhode Island"
+      },
+      {
+       "number": "44",
+       "player": "Matas Deniusas",
+       "status": "Available",
+       "team": "Rhode Island"
+      },
+      {
+       "number": "0",
+       "player": "Logan Carey",
+       "status": "Available",
+       "team": "Saint Joseph's"
+      },
+      {
+       "number": "1",
+       "player": "Mekai Johnson",
+       "status": "Available",
+       "team": "Saint Joseph's"
+      },
+      {
+       "number": "3",
+       "player": "Khaafiq Myers",
+       "status": "Available",
+       "team": "Saint Joseph's"
+      },
+      {
+       "number": "6",
+       "player": "Owen Verna",
+       "status": "Available",
+       "team": "Saint Joseph's"
+      },
+      {
+       "number": "7",
+       "player": "BJ Ranson",
+       "status": "Available",
+       "team": "Saint Joseph's"
+      },
+      {
+       "number": "8",
+       "player": "Luis Nonfon",
+       "status": "Available",
+       "team": "Saint Joseph's"
+      },
+      {
+       "number": "10",
+       "player": "Keoni Sacco",
+       "status": "Available",
+       "team": "Saint Joseph's"
+      },
+      {
+       "number": "11",
+       "player": "Jaiden Glover-Toscano",
+       "status": "Available",
+       "team": "Saint Joseph's"
+      },
+      {
+       "number": "13",
+       "player": "Austin Williford",
+       "status": "Available",
+       "team": "Saint Joseph's"
+      },
+      {
+       "number": "15",
+       "player": "Sean Logan",
+       "status": "Available",
+       "team": "Saint Joseph's"
+      },
+      {
+       "number": "20",
+       "player": "Billy Rayer",
+       "status": "Available",
+       "team": "Saint Joseph's"
+      },
+      {
+       "number": "21",
+       "player": "Davis Kemper",
+       "status": "Available",
+       "team": "Saint Joseph's"
+      },
+      {
+       "number": "22",
+       "player": "Donovan Flamer",
+       "status": "Available",
+       "team": "Saint Joseph's"
+      },
+      {
+       "number": "23",
+       "player": "Gavin Marrs",
+       "status": "Out",
+       "team": "Saint Joseph's"
+      },
+      {
+       "number": "24",
+       "player": "Will Lange",
+       "status": "Available",
+       "team": "Saint Joseph's"
+      }
+     ],
      "postedTime": "16:15:00",
      "postedUtc": "2026-12-30T21:15:00Z",
      "publishDate": "2026-12-30",
-     "reportType": "Report Pending",
+     "reportType": "Game Day",
      "startUtc": "2026-12-31T00:00:00Z",
      "time": "19:00:00",
      "tz": "ET"
@@ -41,11 +433,198 @@
      "home": "Duquesne",
      "location": "Pittsburgh, PA",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "2",
+       "player": "Eetu Heinonen",
+       "status": "Available",
+       "team": "Davidson"
+      },
+      {
+       "number": "3",
+       "player": "Nick Coval",
+       "status": "Available",
+       "team": "Davidson"
+      },
+      {
+       "number": "4",
+       "player": "Josh Scovens",
+       "status": "Available",
+       "team": "Davidson"
+      },
+      {
+       "number": "5",
+       "player": "Jackson Keith",
+       "status": "Available",
+       "team": "Davidson"
+      },
+      {
+       "number": "10",
+       "player": "Malik Davis",
+       "status": "Available",
+       "team": "Davidson"
+      },
+      {
+       "number": "11",
+       "player": "Sam Brown",
+       "status": "Available",
+       "team": "Davidson"
+      },
+      {
+       "number": "14",
+       "player": "Phillip Kavu",
+       "status": "Available",
+       "team": "Davidson"
+      },
+      {
+       "number": "15",
+       "player": "John Carter",
+       "status": "Available",
+       "team": "Davidson"
+      },
+      {
+       "number": "16",
+       "player": "Ian Platteeuw",
+       "status": "Available",
+       "team": "Davidson"
+      },
+      {
+       "number": "24",
+       "player": "JaQualon Roberts",
+       "status": "Available",
+       "team": "Davidson"
+      },
+      {
+       "number": "25",
+       "player": "Nick Janowski",
+       "status": "Available",
+       "team": "Davidson"
+      },
+      {
+       "number": "28",
+       "player": "Tom Stoiber",
+       "status": "Available",
+       "team": "Davidson"
+      },
+      {
+       "number": "35",
+       "player": "Quadri Bashiru",
+       "status": "Available",
+       "team": "Davidson"
+      },
+      {
+       "number": "50",
+       "player": "John Nowland",
+       "status": "Available",
+       "team": "Davidson"
+      },
+      {
+       "number": "53",
+       "player": "Honor Withers Carello",
+       "status": "Available",
+       "team": "Davidson"
+      },
+      {
+       "number": "0",
+       "player": "Brandon Hall",
+       "status": "Out",
+       "team": "Duquesne"
+      },
+      {
+       "number": "1",
+       "player": "Tarence Guinyard",
+       "status": "Available",
+       "team": "Duquesne"
+      },
+      {
+       "number": "3",
+       "player": "Stephen Olowoniyi",
+       "status": "Available",
+       "team": "Duquesne"
+      },
+      {
+       "number": "4",
+       "player": "Izaiah Pasha",
+       "status": "Available",
+       "team": "Duquesne"
+      },
+      {
+       "number": "5",
+       "player": "Zoje Owinje",
+       "status": "Available",
+       "team": "Duquesne"
+      },
+      {
+       "number": "8",
+       "player": "Arness Lawson",
+       "status": "Available",
+       "team": "Duquesne"
+      },
+      {
+       "number": "14",
+       "player": "Jackson Williams",
+       "status": "Available",
+       "team": "Duquesne"
+      },
+      {
+       "number": "16",
+       "player": "Ege Demir",
+       "status": "Available",
+       "team": "Duquesne"
+      },
+      {
+       "number": "17",
+       "player": "Frederik Jellum",
+       "status": "Available",
+       "team": "Duquesne"
+      },
+      {
+       "number": "18",
+       "player": "Chaim Galbut",
+       "status": "Available",
+       "team": "Duquesne"
+      },
+      {
+       "number": "19",
+       "player": "Josh Smith",
+       "status": "Available",
+       "team": "Duquesne"
+      },
+      {
+       "number": "20",
+       "player": "Kerem Konan",
+       "status": "Out",
+       "team": "Duquesne"
+      },
+      {
+       "number": "21",
+       "player": "Dimitrios Ntapsis",
+       "status": "Out",
+       "team": "Duquesne"
+      },
+      {
+       "number": "32",
+       "player": "Ethan Anish",
+       "status": "Available",
+       "team": "Duquesne"
+      },
+      {
+       "number": "42",
+       "player": "Yoav Berman",
+       "status": "Available",
+       "team": "Duquesne"
+      },
+      {
+       "number": "44",
+       "player": "Jake DiMichele",
+       "status": "Available",
+       "team": "Duquesne"
+      }
+     ],
      "postedTime": "16:15:00",
      "postedUtc": "2026-12-30T21:15:00Z",
      "publishDate": "2026-12-30",
-     "reportType": "Report Pending",
+     "reportType": "Game Day",
      "startUtc": "2026-12-31T00:00:00Z",
      "time": "19:00:00",
      "tz": "ET"
@@ -57,11 +636,198 @@
      "home": "Fordham",
      "location": "Bronx, NY",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "Kellen Thames",
+       "status": "Available",
+       "team": "Saint Louis"
+      },
+      {
+       "number": "1",
+       "player": "Quentin Jones",
+       "status": "Available",
+       "team": "Saint Louis"
+      },
+      {
+       "number": "2",
+       "player": "Badara Diakite",
+       "status": "Available",
+       "team": "Saint Louis"
+      },
+      {
+       "number": "3",
+       "player": "Trey Green",
+       "status": "Available",
+       "team": "Saint Louis"
+      },
+      {
+       "number": "4",
+       "player": "Amari McCottry",
+       "status": "Available",
+       "team": "Saint Louis"
+      },
+      {
+       "number": "6",
+       "player": "Sheek Pearson",
+       "status": "Available",
+       "team": "Saint Louis"
+      },
+      {
+       "number": "7",
+       "player": "Alon Michaeli",
+       "status": "Available",
+       "team": "Saint Louis"
+      },
+      {
+       "number": "9",
+       "player": "Ishan Sharma",
+       "status": "Available",
+       "team": "Saint Louis"
+      },
+      {
+       "number": "10",
+       "player": "Jamison White",
+       "status": "Available",
+       "team": "Saint Louis"
+      },
+      {
+       "number": "11",
+       "player": "Jermel Thomas",
+       "status": "Available",
+       "team": "Saint Louis"
+      },
+      {
+       "number": "12",
+       "player": "Isaac Holmes",
+       "status": "Available",
+       "team": "Saint Louis"
+      },
+      {
+       "number": "14",
+       "player": "Luke Laczkowski",
+       "status": "Available",
+       "team": "Saint Louis"
+      },
+      {
+       "number": "15",
+       "player": "Jax Kerr",
+       "status": "Available",
+       "team": "Saint Louis"
+      },
+      {
+       "number": "21",
+       "player": "Yousaf Ahmad",
+       "status": "Available",
+       "team": "Saint Louis"
+      },
+      {
+       "number": "24",
+       "player": "Cam Hutson",
+       "status": "Available",
+       "team": "Saint Louis"
+      },
+      {
+       "number": "31",
+       "player": "Elijah Strong",
+       "status": "Available",
+       "team": "Saint Louis"
+      },
+      {
+       "number": "0",
+       "player": "Abass Bodija",
+       "status": "Available",
+       "team": "Fordham"
+      },
+      {
+       "number": "1",
+       "player": "Hassan Koureissi",
+       "status": "Available",
+       "team": "Fordham"
+      },
+      {
+       "number": "2",
+       "player": "Amir Lindsey",
+       "status": "Available",
+       "team": "Fordham"
+      },
+      {
+       "number": "3",
+       "player": "Jack Whitbourn",
+       "status": "Available",
+       "team": "Fordham"
+      },
+      {
+       "number": "4",
+       "player": "Desmond Bellot",
+       "status": "Out",
+       "team": "Fordham"
+      },
+      {
+       "number": "5",
+       "player": "Lateef Patrick",
+       "status": "Available",
+       "team": "Fordham"
+      },
+      {
+       "number": "8",
+       "player": "JJ Laboy",
+       "status": "Available",
+       "team": "Fordham"
+      },
+      {
+       "number": "12",
+       "player": "Rikus Schulte",
+       "status": "Available",
+       "team": "Fordham"
+      },
+      {
+       "number": "13",
+       "player": "Akira Jacobs",
+       "status": "Available",
+       "team": "Fordham"
+      },
+      {
+       "number": "14",
+       "player": "Roor Akhuar",
+       "status": "Available",
+       "team": "Fordham"
+      },
+      {
+       "number": "15",
+       "player": "Kelvin Odih",
+       "status": "Available",
+       "team": "Fordham"
+      },
+      {
+       "number": "21",
+       "player": "Aidan Crotty",
+       "status": "Available",
+       "team": "Fordham"
+      },
+      {
+       "number": "23",
+       "player": "Max Miller",
+       "status": "Available",
+       "team": "Fordham"
+      },
+      {
+       "number": "24",
+       "player": "Frank Siaca Bey",
+       "status": "Available",
+       "team": "Fordham"
+      },
+      {
+       "number": "35",
+       "player": "Omar Essam",
+       "status": "Available",
+       "team": "Fordham"
+      }
+     ],
      "postedTime": "16:15:00",
      "postedUtc": "2026-12-30T21:15:00Z",
      "publishDate": "2026-12-30",
-     "reportType": "Report Pending",
+     "reportType": "Game Day",
      "startUtc": "2026-12-31T00:00:00Z",
      "time": "19:00:00",
      "tz": "ET"
@@ -73,11 +839,210 @@
      "home": "George Mason",
      "location": "Fairfax, VA",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "Chad Cook",
+       "status": "Available",
+       "team": "Richmond"
+      },
+      {
+       "number": "1",
+       "player": "Dominick Stewart",
+       "status": "Available",
+       "team": "Richmond"
+      },
+      {
+       "number": "2",
+       "player": "Sam Simmons",
+       "status": "Available",
+       "team": "Richmond"
+      },
+      {
+       "number": "3",
+       "player": "Aiden Argabright",
+       "status": "Available",
+       "team": "Richmond"
+      },
+      {
+       "number": "4",
+       "player": "Andrew Ball",
+       "status": "Available",
+       "team": "Richmond"
+      },
+      {
+       "number": "5",
+       "player": "Collin Tanner",
+       "status": "Available",
+       "team": "Richmond"
+      },
+      {
+       "number": "6",
+       "player": "Jack McCaffery",
+       "status": "Out",
+       "team": "Richmond"
+      },
+      {
+       "number": "7",
+       "player": "Jamie Kaiser",
+       "status": "Available",
+       "team": "Richmond"
+      },
+      {
+       "number": "8",
+       "player": "Donovan Richardson",
+       "status": "Available",
+       "team": "Richmond"
+      },
+      {
+       "number": "10",
+       "player": "Jaden Shoultz",
+       "status": "Available",
+       "team": "Richmond"
+      },
+      {
+       "number": "11",
+       "player": "Will Harper",
+       "status": "Available",
+       "team": "Richmond"
+      },
+      {
+       "number": "13",
+       "player": "Derin Saran",
+       "status": "Available",
+       "team": "Richmond"
+      },
+      {
+       "number": "15",
+       "player": "Kirby Mooney",
+       "status": "Available",
+       "team": "Richmond"
+      },
+      {
+       "number": "16",
+       "player": "Dylan Homenick",
+       "status": "Available",
+       "team": "Richmond"
+      },
+      {
+       "number": "21",
+       "player": "Amon D\u00f6rries",
+       "status": "Available",
+       "team": "Richmond"
+      },
+      {
+       "number": "22",
+       "player": "Dane Caldwell",
+       "status": "Available",
+       "team": "Richmond"
+      },
+      {
+       "number": "0",
+       "player": "Makhal Valentine",
+       "status": "Available",
+       "team": "George Mason"
+      },
+      {
+       "number": "1",
+       "player": "Brayden O'Connor",
+       "status": "Available",
+       "team": "George Mason"
+      },
+      {
+       "number": "3",
+       "player": "Peyton Miller",
+       "status": "Available",
+       "team": "George Mason"
+      },
+      {
+       "number": "4",
+       "player": "Efeosa Oliogu-Elabor",
+       "status": "Available",
+       "team": "George Mason"
+      },
+      {
+       "number": "5",
+       "player": "Shane Pendergrass",
+       "status": "Available",
+       "team": "George Mason"
+      },
+      {
+       "number": "6",
+       "player": "Baraka Okojie",
+       "status": "Available",
+       "team": "George Mason"
+      },
+      {
+       "number": "10",
+       "player": "Emmanuel Kanga",
+       "status": "Out",
+       "team": "George Mason"
+      },
+      {
+       "number": "11",
+       "player": "Bryton Barrett",
+       "status": "Available",
+       "team": "George Mason"
+      },
+      {
+       "number": "12",
+       "player": "Ben Woodward",
+       "status": "Available",
+       "team": "George Mason"
+      },
+      {
+       "number": "13",
+       "player": "Malik Presley",
+       "status": "Available",
+       "team": "George Mason"
+      },
+      {
+       "number": "14",
+       "player": "TJ Prosise",
+       "status": "Available",
+       "team": "George Mason"
+      },
+      {
+       "number": "18",
+       "player": "Emmett Adair",
+       "status": "Available",
+       "team": "George Mason"
+      },
+      {
+       "number": "31",
+       "player": "Ryan-Preston Mendy",
+       "status": "Available",
+       "team": "George Mason"
+      },
+      {
+       "number": "33",
+       "player": "Elijah Jones",
+       "status": "Out",
+       "team": "George Mason"
+      },
+      {
+       "number": "44",
+       "player": "Michael Marcus",
+       "status": "Available",
+       "team": "George Mason"
+      },
+      {
+       "number": "45",
+       "player": "Lilian Marville",
+       "status": "Available",
+       "team": "George Mason"
+      },
+      {
+       "number": "46",
+       "player": "James Nnaji",
+       "status": "Available",
+       "team": "George Mason"
+      }
+     ],
      "postedTime": "16:15:00",
      "postedUtc": "2026-12-30T21:15:00Z",
      "publishDate": "2026-12-30",
-     "reportType": "Report Pending",
+     "reportType": "Game Day",
      "startUtc": "2026-12-31T00:00:00Z",
      "time": "19:00:00",
      "tz": "ET"
@@ -89,11 +1054,192 @@
      "home": "St. Bonaventure",
      "location": "St. Bonaventure, NY",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "Brandon Jennings",
+       "status": "Available",
+       "team": "VCU"
+      },
+      {
+       "number": "1",
+       "player": "Blake Harper",
+       "status": "Available",
+       "team": "VCU"
+      },
+      {
+       "number": "2",
+       "player": "Sammy Jackson",
+       "status": "Available",
+       "team": "VCU"
+      },
+      {
+       "number": "4",
+       "player": "Ahmad Nowell",
+       "status": "Available",
+       "team": "VCU"
+      },
+      {
+       "number": "5",
+       "player": "Nyk Lewis",
+       "status": "Available",
+       "team": "VCU"
+      },
+      {
+       "number": "7",
+       "player": "Collin Ross",
+       "status": "Available",
+       "team": "VCU"
+      },
+      {
+       "number": "8",
+       "player": "Michael Belle",
+       "status": "Available",
+       "team": "VCU"
+      },
+      {
+       "number": "9",
+       "player": "Stefan Plisnic",
+       "status": "Available",
+       "team": "VCU"
+      },
+      {
+       "number": "10",
+       "player": "Torey Alston",
+       "status": "Available",
+       "team": "VCU"
+      },
+      {
+       "number": "14",
+       "player": "Jordan Tillery",
+       "status": "Available",
+       "team": "VCU"
+      },
+      {
+       "number": "15",
+       "player": "Tyrell Ward",
+       "status": "Available",
+       "team": "VCU"
+      },
+      {
+       "number": "17",
+       "player": "Lazar Djokovic",
+       "status": "Available",
+       "team": "VCU"
+      },
+      {
+       "number": "22",
+       "player": "Nyle Ralph-Beyer",
+       "status": "Available",
+       "team": "VCU"
+      },
+      {
+       "number": "23",
+       "player": "Joshua Wyche",
+       "status": "Available",
+       "team": "VCU"
+      },
+      {
+       "number": "1",
+       "player": "Ilia Ermakov",
+       "status": "Available",
+       "team": "St. Bonaventure"
+      },
+      {
+       "number": "2",
+       "player": "Mason Blackwood",
+       "status": "Available",
+       "team": "St. Bonaventure"
+      },
+      {
+       "number": "3",
+       "player": "Akbar Waheed",
+       "status": "Available",
+       "team": "St. Bonaventure"
+      },
+      {
+       "number": "4",
+       "player": "Cameron Blankenberg",
+       "status": "Available",
+       "team": "St. Bonaventure"
+      },
+      {
+       "number": "5",
+       "player": "Ryan Heath",
+       "status": "Available",
+       "team": "St. Bonaventure"
+      },
+      {
+       "number": "8",
+       "player": "Taj Au-Duke",
+       "status": "Available",
+       "team": "St. Bonaventure"
+      },
+      {
+       "number": "10",
+       "player": "Leo Kirk",
+       "status": "Available",
+       "team": "St. Bonaventure"
+      },
+      {
+       "number": "11",
+       "player": "Ari Fulton",
+       "status": "Available",
+       "team": "St. Bonaventure"
+      },
+      {
+       "number": "12",
+       "player": "John Ikpotokin",
+       "status": "Available",
+       "team": "St. Bonaventure"
+      },
+      {
+       "number": "15",
+       "player": "Jack DeRose",
+       "status": "Available",
+       "team": "St. Bonaventure"
+      },
+      {
+       "number": "17",
+       "player": "Chiek Diallo",
+       "status": "Available",
+       "team": "St. Bonaventure"
+      },
+      {
+       "number": "18",
+       "player": "Zach Philipkoski",
+       "status": "Available",
+       "team": "St. Bonaventure"
+      },
+      {
+       "number": "20",
+       "player": "Achille Lonati",
+       "status": "Out",
+       "team": "St. Bonaventure"
+      },
+      {
+       "number": "24",
+       "player": "Benjamin Bill",
+       "status": "Available",
+       "team": "St. Bonaventure"
+      },
+      {
+       "number": "30",
+       "player": "Ryan Kalambay",
+       "status": "Available",
+       "team": "St. Bonaventure"
+      },
+      {
+       "number": "32",
+       "player": "Joe Grahovac",
+       "status": "Available",
+       "team": "St. Bonaventure"
+      }
+     ],
      "postedTime": "17:15:00",
      "postedUtc": "2026-12-30T22:15:00Z",
      "publishDate": "2026-12-30",
-     "reportType": "Report Pending",
+     "reportType": "Game Day",
      "startUtc": "2026-12-31T01:00:00Z",
      "time": "20:00:00",
      "tz": "ET"
@@ -105,11 +1251,204 @@
      "home": "Loyola Chicago",
      "location": "Chicago, IL",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "Omari Witherspoon",
+       "status": "Available",
+       "team": "George Washington"
+      },
+      {
+       "number": "1",
+       "player": "Jalen Rougier-Roane",
+       "status": "Out",
+       "team": "George Washington"
+      },
+      {
+       "number": "2",
+       "player": "Aidan Shaw",
+       "status": "Available",
+       "team": "George Washington"
+      },
+      {
+       "number": "3",
+       "player": "Ryder Frost",
+       "status": "Available",
+       "team": "George Washington"
+      },
+      {
+       "number": "4",
+       "player": "Felix Kossaras",
+       "status": "Available",
+       "team": "George Washington"
+      },
+      {
+       "number": "5",
+       "player": "Malachi Arrington",
+       "status": "Available",
+       "team": "George Washington"
+      },
+      {
+       "number": "7",
+       "player": "Jean Aranguren",
+       "status": "Available",
+       "team": "George Washington"
+      },
+      {
+       "number": "8",
+       "player": "Promis N'Landu",
+       "status": "Available",
+       "team": "George Washington"
+      },
+      {
+       "number": "10",
+       "player": "Jayvon Rampersant",
+       "status": "Available",
+       "team": "George Washington"
+      },
+      {
+       "number": "11",
+       "player": "Dylan James",
+       "status": "Available",
+       "team": "George Washington"
+      },
+      {
+       "number": "13",
+       "player": "Lovro Urbiha",
+       "status": "Available",
+       "team": "George Washington"
+      },
+      {
+       "number": "19",
+       "player": "Andrija Vukovic",
+       "status": "Available",
+       "team": "George Washington"
+      },
+      {
+       "number": "21",
+       "player": "Andrew Phillips",
+       "status": "Available",
+       "team": "George Washington"
+      },
+      {
+       "number": "23",
+       "player": "Terrance Arceneaux",
+       "status": "Available",
+       "team": "George Washington"
+      },
+      {
+       "number": "32",
+       "player": "Amir Arrington",
+       "status": "Out",
+       "team": "George Washington"
+      },
+      {
+       "number": "39",
+       "player": "Deng Manyang",
+       "status": "Available",
+       "team": "George Washington"
+      },
+      {
+       "number": "0",
+       "player": "Dayan Nessah",
+       "status": "Available",
+       "team": "Loyola Chicago"
+      },
+      {
+       "number": "1",
+       "player": "Jason Schofield",
+       "status": "Available",
+       "team": "Loyola Chicago"
+      },
+      {
+       "number": "2",
+       "player": "Guillaume Grotzinger",
+       "status": "Available",
+       "team": "Loyola Chicago"
+      },
+      {
+       "number": "4",
+       "player": "Sterling Knox",
+       "status": "Out",
+       "team": "Loyola Chicago"
+      },
+      {
+       "number": "5",
+       "player": "Dayton Williams",
+       "status": "Available",
+       "team": "Loyola Chicago"
+      },
+      {
+       "number": "6",
+       "player": "Chris Jeffrey",
+       "status": "Available",
+       "team": "Loyola Chicago"
+      },
+      {
+       "number": "7",
+       "player": "Eddie Ricks",
+       "status": "Out",
+       "team": "Loyola Chicago"
+      },
+      {
+       "number": "8",
+       "player": "Nic Anderson",
+       "status": "Available",
+       "team": "Loyola Chicago"
+      },
+      {
+       "number": "9",
+       "player": "Elias Rapieque",
+       "status": "Available",
+       "team": "Loyola Chicago"
+      },
+      {
+       "number": "10",
+       "player": "Ryan Kreager",
+       "status": "Available",
+       "team": "Loyola Chicago"
+      },
+      {
+       "number": "12",
+       "player": "Donald Hand",
+       "status": "Out",
+       "team": "Loyola Chicago"
+      },
+      {
+       "number": "13",
+       "player": "Xavier Amos",
+       "status": "Available",
+       "team": "Loyola Chicago"
+      },
+      {
+       "number": "22",
+       "player": "Ryan Agarwal",
+       "status": "Available",
+       "team": "Loyola Chicago"
+      },
+      {
+       "number": "24",
+       "player": "Jayden Dawson",
+       "status": "Available",
+       "team": "Loyola Chicago"
+      },
+      {
+       "number": "25",
+       "player": "Malick Diallo",
+       "status": "Available",
+       "team": "Loyola Chicago"
+      },
+      {
+       "number": "50",
+       "player": "Aidan Wing",
+       "status": "Available",
+       "team": "Loyola Chicago"
+      }
+     ],
      "postedTime": "17:15:00",
      "postedUtc": "2026-12-30T22:15:00Z",
      "publishDate": "2026-12-30",
-     "reportType": "Report Pending",
+     "reportType": "Game Day",
      "startUtc": "2026-12-31T01:00:00Z",
      "time": "20:00:00",
      "tz": "ET"
@@ -124,987 +1463,7 @@
    "text": "No BIG EAST Games Today"
   },
   "MVC": {
-   "games": [
-    {
-     "away": "Northern Iowa",
-     "date": "2026-12-29",
-     "gameId": "10004272",
-     "home": "Belmont",
-     "location": "Nashville, TN",
-     "neutral": false,
-     "players": [
-      {
-       "number": "0",
-       "player": "Redek Born",
-       "status": "Available",
-       "team": "Northern Iowa"
-      },
-      {
-       "number": "1",
-       "player": "Greyson Uelmen",
-       "status": "Available",
-       "team": "Northern Iowa"
-      },
-      {
-       "number": "2",
-       "player": "Geon Hutchins",
-       "status": "Available",
-       "team": "Northern Iowa"
-      },
-      {
-       "number": "3",
-       "player": "Tate McCubbin",
-       "status": "Available",
-       "team": "Northern Iowa"
-      },
-      {
-       "number": "5",
-       "player": "Jaydon Kimbrough",
-       "status": "Available",
-       "team": "Northern Iowa"
-      },
-      {
-       "number": "7",
-       "player": "Jules Isebaert",
-       "status": "Available",
-       "team": "Northern Iowa"
-      },
-      {
-       "number": "8",
-       "player": "Carson Vis",
-       "status": "Available",
-       "team": "Northern Iowa"
-      },
-      {
-       "number": "9",
-       "player": "Levi Valdo",
-       "status": "Available",
-       "team": "Northern Iowa"
-      },
-      {
-       "number": "15",
-       "player": "Cade Courbat",
-       "status": "Available",
-       "team": "Northern Iowa"
-      },
-      {
-       "number": "22",
-       "player": "Kyle Pock",
-       "status": "Available",
-       "team": "Northern Iowa"
-      },
-      {
-       "number": "24",
-       "player": "Jalen Wilson",
-       "status": "Available",
-       "team": "Northern Iowa"
-      },
-      {
-       "number": "31",
-       "player": "Isaiah Johnson-Arigu",
-       "status": "Available",
-       "team": "Northern Iowa"
-      },
-      {
-       "number": "32",
-       "player": "Will Gerdes",
-       "status": "Available",
-       "team": "Northern Iowa"
-      },
-      {
-       "number": "35",
-       "player": "Ian Smikle",
-       "status": "Available",
-       "team": "Northern Iowa"
-      },
-      {
-       "number": "0",
-       "player": "Ethan Sage",
-       "status": "Available",
-       "team": "Belmont"
-      },
-      {
-       "number": "1",
-       "player": "Matthew Zobrist",
-       "status": "Available",
-       "team": "Belmont"
-      },
-      {
-       "number": "2",
-       "player": "Jack Smiley",
-       "status": "Available",
-       "team": "Belmont"
-      },
-      {
-       "number": "3",
-       "player": "Isaiah West",
-       "status": "Available",
-       "team": "Belmont"
-      },
-      {
-       "number": "4",
-       "player": "Aleksa Ristic",
-       "status": "Available",
-       "team": "Belmont"
-      },
-      {
-       "number": "5",
-       "player": "Eoin Dillon",
-       "status": "Available",
-       "team": "Belmont"
-      },
-      {
-       "number": "8",
-       "player": "Eli Brown",
-       "status": "Available",
-       "team": "Belmont"
-      },
-      {
-       "number": "9",
-       "player": "Vincent Neugebauer",
-       "status": "Available",
-       "team": "Belmont"
-      },
-      {
-       "number": "10",
-       "player": "Jabez Jenkins",
-       "status": "Available",
-       "team": "Belmont"
-      },
-      {
-       "number": "11",
-       "player": "Kayden Fish",
-       "status": "Available",
-       "team": "Belmont"
-      },
-      {
-       "number": "13",
-       "player": "Cooper Haynes",
-       "status": "Out",
-       "team": "Belmont"
-      },
-      {
-       "number": "22",
-       "player": "Cooper Knowles",
-       "status": "Available",
-       "team": "Belmont"
-      },
-      {
-       "number": "23",
-       "player": "Charlie Gersmehl",
-       "status": "Available",
-       "team": "Belmont"
-      },
-      {
-       "number": "33",
-       "player": "Graydon Lemke",
-       "status": "Available",
-       "team": "Belmont"
-      }
-     ],
-     "postedTime": "16:00:00",
-     "postedUtc": "2026-12-29T22:00:00Z",
-     "publishDate": "2026-12-29",
-     "reportType": "Game Day",
-     "startUtc": "2026-12-30T00:00:00Z",
-     "time": "18:00:00",
-     "tz": "CT"
-    },
-    {
-     "away": "UIC",
-     "date": "2026-12-29",
-     "gameId": "10004286",
-     "home": "Murray State",
-     "location": "Murray, KY",
-     "neutral": false,
-     "players": [
-      {
-       "number": "0",
-       "player": "Ahmad Henderson",
-       "status": "Available",
-       "team": "UIC"
-      },
-      {
-       "number": "1",
-       "player": "Jayce Nathaniel",
-       "status": "Available",
-       "team": "UIC"
-      },
-      {
-       "number": "2",
-       "player": "Elijah Garrett",
-       "status": "Available",
-       "team": "UIC"
-      },
-      {
-       "number": "3",
-       "player": "Asa Thomas",
-       "status": "Out",
-       "team": "UIC"
-      },
-      {
-       "number": "4",
-       "player": "Nano Barrantes",
-       "status": "Available",
-       "team": "UIC"
-      },
-      {
-       "number": "5",
-       "player": "Rashund Washington",
-       "status": "Available",
-       "team": "UIC"
-      },
-      {
-       "number": "6",
-       "player": "DJ Hudson",
-       "status": "Available",
-       "team": "UIC"
-      },
-      {
-       "number": "8",
-       "player": "Mario Wooden",
-       "status": "Available",
-       "team": "UIC"
-      },
-      {
-       "number": "10",
-       "player": "Lucas Scroggins",
-       "status": "Available",
-       "team": "UIC"
-      },
-      {
-       "number": "13",
-       "player": "Rocco Pagliocca",
-       "status": "Out",
-       "team": "UIC"
-      },
-      {
-       "number": "14",
-       "player": "Andy Johnson",
-       "status": "Out",
-       "team": "UIC"
-      },
-      {
-       "number": "18",
-       "player": "Dikembe Shaw",
-       "status": "Available",
-       "team": "UIC"
-      },
-      {
-       "number": "22",
-       "player": "Mekhi Lowery",
-       "status": "Available",
-       "team": "UIC"
-      },
-      {
-       "number": "23",
-       "player": "Gabe Cupps",
-       "status": "Available",
-       "team": "UIC"
-      },
-      {
-       "number": "55",
-       "player": "Benny Gealer",
-       "status": "Available",
-       "team": "UIC"
-      },
-      {
-       "number": "0",
-       "player": "Kaden Magwood",
-       "status": "Available",
-       "team": "Murray State"
-      },
-      {
-       "number": "2",
-       "player": "Mathis Courbon",
-       "status": "Available",
-       "team": "Murray State"
-      },
-      {
-       "number": "4",
-       "player": "Mark Padjen",
-       "status": "Available",
-       "team": "Murray State"
-      },
-      {
-       "number": "6",
-       "player": "Christian Jones",
-       "status": "Available",
-       "team": "Murray State"
-      },
-      {
-       "number": "7",
-       "player": "Ben Shtolzberg",
-       "status": "Available",
-       "team": "Murray State"
-      },
-      {
-       "number": "8",
-       "player": "Talis Soulhac",
-       "status": "Available",
-       "team": "Murray State"
-      },
-      {
-       "number": "9",
-       "player": "Pavle Nikolic",
-       "status": "Available",
-       "team": "Murray State"
-      },
-      {
-       "number": "11",
-       "player": "Brigham Rogers",
-       "status": "Available",
-       "team": "Murray State"
-      },
-      {
-       "number": "13",
-       "player": "Navon Shabazz",
-       "status": "Available",
-       "team": "Murray State"
-      },
-      {
-       "number": "14",
-       "player": "Lachlan Crate",
-       "status": "Available",
-       "team": "Murray State"
-      },
-      {
-       "number": "16",
-       "player": "Jonas Boulefaa",
-       "status": "Available",
-       "team": "Murray State"
-      },
-      {
-       "number": "23",
-       "player": "Shon Tupuola",
-       "status": "Out",
-       "team": "Murray State"
-      },
-      {
-       "number": "25",
-       "player": "Dillon Butler",
-       "status": "Available",
-       "team": "Murray State"
-      },
-      {
-       "number": "34",
-       "player": "Brayden Shorter",
-       "status": "Available",
-       "team": "Murray State"
-      },
-      {
-       "number": "77",
-       "player": "Roman Domon",
-       "status": "Available",
-       "team": "Murray State"
-      }
-     ],
-     "postedTime": "17:00:00",
-     "postedUtc": "2026-12-29T23:00:00Z",
-     "publishDate": "2026-12-29",
-     "reportType": "Game Day",
-     "startUtc": "2026-12-30T01:00:00Z",
-     "time": "19:00:00",
-     "tz": "CT"
-    },
-    {
-     "away": "Valparaiso",
-     "date": "2026-12-29",
-     "gameId": "10004290",
-     "home": "Bradley",
-     "location": "Peoria, IL",
-     "neutral": false,
-     "players": [
-      {
-       "number": "0",
-       "player": "Rajan Roberts",
-       "status": "Available",
-       "team": "Valparaiso"
-      },
-      {
-       "number": "1",
-       "player": "Justus McNair",
-       "status": "Available",
-       "team": "Valparaiso"
-      },
-      {
-       "number": "2",
-       "player": "Rakim Chaney",
-       "status": "Available",
-       "team": "Valparaiso"
-      },
-      {
-       "number": "3",
-       "player": "Dylan Moles",
-       "status": "Available",
-       "team": "Valparaiso"
-      },
-      {
-       "number": "4",
-       "player": "Bruno Alocen",
-       "status": "Available",
-       "team": "Valparaiso"
-      },
-      {
-       "number": "5",
-       "player": "Camden Webster",
-       "status": "Available",
-       "team": "Valparaiso"
-      },
-      {
-       "number": "7",
-       "player": "JT Pettigrew",
-       "status": "Available",
-       "team": "Valparaiso"
-      },
-      {
-       "number": "10",
-       "player": "Justin Curry",
-       "status": "Out",
-       "team": "Valparaiso"
-      },
-      {
-       "number": "11",
-       "player": "George Richardson",
-       "status": "Available",
-       "team": "Valparaiso"
-      },
-      {
-       "number": "12",
-       "player": "Kai Yu",
-       "status": "Available",
-       "team": "Valparaiso"
-      },
-      {
-       "number": "13",
-       "player": "Carter Hopoi",
-       "status": "Available",
-       "team": "Valparaiso"
-      },
-      {
-       "number": "14",
-       "player": "Hudson Scroggins",
-       "status": "Available",
-       "team": "Valparaiso"
-      },
-      {
-       "number": "15",
-       "player": "Kobe Walker",
-       "status": "Available",
-       "team": "Valparaiso"
-      },
-      {
-       "number": "23",
-       "player": "Terron Garrett",
-       "status": "Available",
-       "team": "Valparaiso"
-      },
-      {
-       "number": "32",
-       "player": "Nick Lombardi",
-       "status": "Available",
-       "team": "Valparaiso"
-      },
-      {
-       "number": "44",
-       "player": "Sader Servilus",
-       "status": "Available",
-       "team": "Valparaiso"
-      },
-      {
-       "number": "0",
-       "player": "Noah Williams",
-       "status": "Available",
-       "team": "Bradley"
-      },
-      {
-       "number": "1",
-       "player": "Dietrich Richardson",
-       "status": "Available",
-       "team": "Bradley"
-      },
-      {
-       "number": "2",
-       "player": "Kyle Grill",
-       "status": "Available",
-       "team": "Bradley"
-      },
-      {
-       "number": "3",
-       "player": "Xander Alarie",
-       "status": "Available",
-       "team": "Bradley"
-      },
-      {
-       "number": "4",
-       "player": "Ben Thornbrue",
-       "status": "Available",
-       "team": "Bradley"
-      },
-      {
-       "number": "5",
-       "player": "Jackson Seastrunk",
-       "status": "Available",
-       "team": "Bradley"
-      },
-      {
-       "number": "6",
-       "player": "Max Gaspa",
-       "status": "Available",
-       "team": "Bradley"
-      },
-      {
-       "number": "8",
-       "player": "Dimitrije Pavlovic",
-       "status": "Available",
-       "team": "Bradley"
-      },
-      {
-       "number": "10",
-       "player": "Timoty van der Knaap",
-       "status": "Available",
-       "team": "Bradley"
-      },
-      {
-       "number": "17",
-       "player": "Gustavo Guimaraes",
-       "status": "Available",
-       "team": "Bradley"
-      },
-      {
-       "number": "19",
-       "player": "Josh Ibukunoluwa",
-       "status": "Available",
-       "team": "Bradley"
-      },
-      {
-       "number": "20",
-       "player": "Trevon Payton",
-       "status": "Available",
-       "team": "Bradley"
-      },
-      {
-       "number": "23",
-       "player": "Gus Rugaard",
-       "status": "Available",
-       "team": "Bradley"
-      },
-      {
-       "number": "24",
-       "player": "Race Kowalczyk",
-       "status": "Exempt",
-       "team": "Bradley"
-      },
-      {
-       "number": "77",
-       "player": "Georgi Gerganov",
-       "status": "Out",
-       "team": "Bradley"
-      }
-     ],
-     "postedTime": "18:00:00",
-     "postedUtc": "2026-12-30T00:00:00Z",
-     "publishDate": "2026-12-29",
-     "reportType": "Game Day",
-     "startUtc": "2026-12-30T02:00:00Z",
-     "time": "20:00:00",
-     "tz": "CT"
-    },
-    {
-     "away": "Drake",
-     "date": "2026-12-29",
-     "gameId": "10004296",
-     "home": "Indiana State",
-     "location": "Terre Haute, IN",
-     "neutral": false,
-     "players": [
-      {
-       "number": "0",
-       "player": "Dothan Ijadimbola",
-       "status": "Available",
-       "team": "Drake"
-      },
-      {
-       "number": "1",
-       "player": "Owen Larson",
-       "status": "Available",
-       "team": "Drake"
-      },
-      {
-       "number": "2",
-       "player": "Griffen Goodbary",
-       "status": "Out",
-       "team": "Drake"
-      },
-      {
-       "number": "3",
-       "player": "Dre Kindell",
-       "status": "Available",
-       "team": "Drake"
-      },
-      {
-       "number": "4",
-       "player": "Jon Carroll",
-       "status": "Available",
-       "team": "Drake"
-      },
-      {
-       "number": "6",
-       "player": "Justin Burns",
-       "status": "Available",
-       "team": "Drake"
-      },
-      {
-       "number": "7",
-       "player": "Gio Quiles",
-       "status": "Available",
-       "team": "Drake"
-      },
-      {
-       "number": "10",
-       "player": "Eli Shetlar",
-       "status": "Available",
-       "team": "Drake"
-      },
-      {
-       "number": "11",
-       "player": "LJ Rush",
-       "status": "Available",
-       "team": "Drake"
-      },
-      {
-       "number": "13",
-       "player": "Mason Matulis",
-       "status": "Available",
-       "team": "Drake"
-      },
-      {
-       "number": "20",
-       "player": "Bryson Bahl",
-       "status": "Available",
-       "team": "Drake"
-      },
-      {
-       "number": "21",
-       "player": "Andrew Alia",
-       "status": "Available",
-       "team": "Drake"
-      },
-      {
-       "number": "22",
-       "player": "Miles Flemons",
-       "status": "Out",
-       "team": "Drake"
-      },
-      {
-       "number": "32",
-       "player": "Gabe Oldham",
-       "status": "Available",
-       "team": "Drake"
-      },
-      {
-       "number": "0",
-       "player": "DeShawn Denson",
-       "status": "Available",
-       "team": "Indiana State"
-      },
-      {
-       "number": "1",
-       "player": "EJ McQuillan",
-       "status": "Available",
-       "team": "Indiana State"
-      },
-      {
-       "number": "2",
-       "player": "Meechie White",
-       "status": "Available",
-       "team": "Indiana State"
-      },
-      {
-       "number": "3",
-       "player": "EJ Hazelett",
-       "status": "Available",
-       "team": "Indiana State"
-      },
-      {
-       "number": "5",
-       "player": "Chance Puryear",
-       "status": "Available",
-       "team": "Indiana State"
-      },
-      {
-       "number": "7",
-       "player": "Karmani Gregory",
-       "status": "Available",
-       "team": "Indiana State"
-      },
-      {
-       "number": "9",
-       "player": "Duce Paschal",
-       "status": "Available",
-       "team": "Indiana State"
-      },
-      {
-       "number": "11",
-       "player": "Kingston Land",
-       "status": "Available",
-       "team": "Indiana State"
-      },
-      {
-       "number": "12",
-       "player": "Greyson Pritzl",
-       "status": "Out",
-       "team": "Indiana State"
-      },
-      {
-       "number": "13",
-       "player": "Maguire Mitchell",
-       "status": "Available",
-       "team": "Indiana State"
-      },
-      {
-       "number": "15",
-       "player": "Aleksa Vlajic",
-       "status": "Available",
-       "team": "Indiana State"
-      },
-      {
-       "number": "21",
-       "player": "Martin Kaupanger",
-       "status": "Available",
-       "team": "Indiana State"
-      },
-      {
-       "number": "23",
-       "player": "Ian Thomas",
-       "status": "Available",
-       "team": "Indiana State"
-      },
-      {
-       "number": "32",
-       "player": "Kade Speckman",
-       "status": "Available",
-       "team": "Indiana State"
-      },
-      {
-       "number": "35",
-       "player": "Jackson Cooper",
-       "status": "Available",
-       "team": "Indiana State"
-      },
-      {
-       "number": "45",
-       "player": "Alessio Calamita",
-       "status": "Available",
-       "team": "Indiana State"
-      }
-     ],
-     "postedTime": "16:00:00",
-     "postedUtc": "2026-12-29T22:00:00Z",
-     "publishDate": "2026-12-29",
-     "reportType": "Game Day",
-     "startUtc": "2026-12-30T00:00:00Z",
-     "time": "18:00:00",
-     "tz": "CT"
-    },
-    {
-     "away": "Illinois State",
-     "date": "2026-12-29",
-     "gameId": "10004300",
-     "home": "Evansville",
-     "location": "Evansville, IN",
-     "neutral": false,
-     "players": [
-      {
-       "number": "0",
-       "player": "Noah Cleveland",
-       "status": "Available",
-       "team": "Illinois State"
-      },
-      {
-       "number": "1",
-       "player": "Deng Garang",
-       "status": "Available",
-       "team": "Illinois State"
-      },
-      {
-       "number": "2",
-       "player": "Isaac Ericksen",
-       "status": "Available",
-       "team": "Illinois State"
-      },
-      {
-       "number": "3",
-       "player": "Mason Klabo",
-       "status": "Available",
-       "team": "Illinois State"
-      },
-      {
-       "number": "4",
-       "player": "Leyton Wolf",
-       "status": "Available",
-       "team": "Illinois State"
-      },
-      {
-       "number": "5",
-       "player": "Demarion Burch",
-       "status": "Out",
-       "team": "Illinois State"
-      },
-      {
-       "number": "9",
-       "player": "Malik Messina-Moore",
-       "status": "Available",
-       "team": "Illinois State"
-      },
-      {
-       "number": "11",
-       "player": "Johnny Kinziger",
-       "status": "Available",
-       "team": "Illinois State"
-      },
-      {
-       "number": "12",
-       "player": "Matthew Szafoni",
-       "status": "Available",
-       "team": "Illinois State"
-      },
-      {
-       "number": "13",
-       "player": "Ty Blake",
-       "status": "Available",
-       "team": "Illinois State"
-      },
-      {
-       "number": "15",
-       "player": "Nick Allen",
-       "status": "Available",
-       "team": "Illinois State"
-      },
-      {
-       "number": "24",
-       "player": "Zaxton King",
-       "status": "Available",
-       "team": "Illinois State"
-      },
-      {
-       "number": "25",
-       "player": "Jordan Williams",
-       "status": "Available",
-       "team": "Illinois State"
-      },
-      {
-       "number": "33",
-       "player": "Louie Semona",
-       "status": "Available",
-       "team": "Illinois State"
-      },
-      {
-       "number": "35",
-       "player": "Chase Walker",
-       "status": "Available",
-       "team": "Illinois State"
-      },
-      {
-       "number": "0",
-       "player": "Bryce Quinet",
-       "status": "Available",
-       "team": "Evansville"
-      },
-      {
-       "number": "1",
-       "player": "Makuei Riek",
-       "status": "Available",
-       "team": "Evansville"
-      },
-      {
-       "number": "3",
-       "player": "Rafayel Masumyan",
-       "status": "Available",
-       "team": "Evansville"
-      },
-      {
-       "number": "4",
-       "player": "Luke Ellspermann",
-       "status": "Available",
-       "team": "Evansville"
-      },
-      {
-       "number": "5",
-       "player": "Junior Kemm",
-       "status": "Available",
-       "team": "Evansville"
-      },
-      {
-       "number": "6",
-       "player": "David Nejezchleb",
-       "status": "Available",
-       "team": "Evansville"
-      },
-      {
-       "number": "7",
-       "player": "Yannick Pinas",
-       "status": "Available",
-       "team": "Evansville"
-      },
-      {
-       "number": "8",
-       "player": "Jake Genschaw",
-       "status": "Available",
-       "team": "Evansville"
-      },
-      {
-       "number": "9",
-       "player": "Max Langenfeld",
-       "status": "Available",
-       "team": "Evansville"
-      },
-      {
-       "number": "13",
-       "player": "James Dyson-Merwe",
-       "status": "Available",
-       "team": "Evansville"
-      },
-      {
-       "number": "23",
-       "player": "AJ Casey",
-       "status": "Available",
-       "team": "Evansville"
-      },
-      {
-       "number": "24",
-       "player": "Caden Symons",
-       "status": "Available",
-       "team": "Evansville"
-      },
-      {
-       "number": "32",
-       "player": "Bryce Renn",
-       "status": "Available",
-       "team": "Evansville"
-      },
-      {
-       "number": "33",
-       "player": "Aaron Gutman",
-       "status": "Available",
-       "team": "Evansville"
-      },
-      {
-       "number": "96",
-       "player": "Gustav Winther",
-       "status": "Available",
-       "team": "Evansville"
-      }
-     ],
-     "postedTime": "17:00:00",
-     "postedUtc": "2026-12-29T23:00:00Z",
-     "publishDate": "2026-12-29",
-     "reportType": "Game Day",
-     "startUtc": "2026-12-30T01:00:00Z",
-     "time": "19:00:00",
-     "tz": "CT"
-    }
-   ],
+   "games": [],
    "sourceUrl": "https://mvc-sports.com/sports/2025/12/27/MBB_1227251036.aspx"
   },
   "SunBelt": {
@@ -1112,7 +1471,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "5f58cdf697137fea",
- "fetchedUtc": "2026-12-30T05:12:51Z",
+ "contentHash": "211f6af38e070d1b",
+ "fetchedUtc": "2026-12-30T23:33:53Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
