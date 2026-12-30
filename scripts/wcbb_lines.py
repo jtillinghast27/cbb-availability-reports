@@ -1,5 +1,5 @@
 """Save public women's college basketball pre-game lines (Action Network scoreboard), final scores, Torvik's public
-women's projections and the time ESPN lists each referee crew, for a personal women's basketball sheet
+women's ratings and the time ESPN lists each referee crew, for a personal women's basketball sheet
 (owner Dec 30 2026 "Yes you can build it. Only BetMGM for now"). Public data only; no credentials.
 
 Usage: python3 scripts/wcbb_lines.py [RUN_SECONDS] [POLL_SECONDS]   (defaults 270, 300 = one poll)
@@ -8,7 +8,7 @@ Writes under wlines/:
                      sc [away, home, away 1H, home 1H] once final, L {book: {G|H: [home spread, total, home ML, away ML,
                      home spread odds, away spread odds, over odds, under odds]}} with pre-game numbers only.
                      Books: 510 / 75 BetMGM, 15 consensus, 30 opener, 68 / 69 / 71 / 123 others.
-  torvik.json        once a day: Torvik's projected points for games from today to three days out.
+  torvik_team.txt    once a day: Torvik's women's team ratings (name|record|adjoe|adjde|tempo; first line = date).
   crews.jsonl        first time ESPN shows a crew for a game with a line: t, espn id, tip, min_before, crew.
 """
 import datetime, json, pathlib, re, sys, time, urllib.request
@@ -17,7 +17,7 @@ UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
       'Accept': 'application/json'}
 BOOKS = '15,30,68,69,71,75,123,510'
 AN = 'https://api.actionnetwork.com/web/v2/scoreboard/ncaaw?bookIds={}&periods=event,firsthalf&date={}&division=D1'
-TV = 'https://barttorvik.com/ncaaw/2027_super_sked.json'
+TV = 'https://barttorvik.com/ncaaw/2027_team_results.json'
 EB = 'https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/scoreboard?dates={}&groups=50&limit=400'
 ES = 'https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/summary?event={}'
 OUT = pathlib.Path('wlines'); OUT.mkdir(exist_ok=True)
@@ -82,32 +82,23 @@ def last_state():
 
 
 def torvik(today):
-    f = OUT / 'torvik.json'
-    if f.exists():
-        try:
-            if json.loads(f.read_text()).get('day') == today:
-                return
-        except Exception:
-            pass
-    if datetime.datetime.now(AZ).hour < 4:
+    """Torvik's public women's team ratings, one request a day. A refusal is not retried until the next day."""
+    f = OUT / 'torvik_team.txt'; mark = OUT / 'torvik_try.txt'
+    if datetime.datetime.now(AZ).hour < 4 or (mark.exists() and mark.read_text().startswith(today)):
         return
-    mark = OUT / 'torvik_try.txt'                      # at most one request every 2 h, whatever happens
-    if mark.exists() and time.time() - float(mark.read_text() or 0) < 7200:
-        return
-    mark.write_text(str(time.time()))
-    j = get(TV, {'User-Agent': 'cbb-availability-reports (GitHub Actions; one request per day)', 'Accept': 'application/json'}, 90)
-    if not j or len(j) < 4000:
-        print('::warning::Torvik women file not available'); return
-    lo = datetime.datetime.now(AZ).date(); G = []
-    for g in j:
+    mark.write_text(today)
+    j = get(TV, {'User-Agent': 'cbb-availability-reports (GitHub Actions; one request per day)', 'Accept': 'application/json'}, 60)
+    if not j or len(j) < 330:
+        print('::warning::Torvik women ratings not available today; keeping the last saved file'); return
+    L = []
+    for x in j:
         try:
-            d = datetime.datetime.strptime(g[1], '%m/%d/%y').date()
-            if lo <= d <= lo + datetime.timedelta(days=3) and 20 < float(g[13]) < 150 and 20 < float(g[19]) < 150:
-                G.append([d.isoformat(), g[8], g[14], round(float(g[13]), 2), round(float(g[19]), 2)])
+            oe, de, t = float(x[4]), float(x[6]), float(x[44])
+            if 40 < oe < 160 and 40 < de < 160 and 50 < t < 95:
+                L.append(f'{x[1]}|{x[3]}|{oe:.3f}|{de:.3f}|{t:.3f}')
         except Exception:
             continue
-    f.write_text(json.dumps({'day': today, 'fetched': datetime.datetime.now(UTC).isoformat(timespec='seconds'), 'games': G}))
-    print('Torvik games', len(G))
+    f.write_text(today + '\n' + '\n'.join(L) + '\n'); print('Torvik teams', len(L))
 
 
 crew_done = set()
