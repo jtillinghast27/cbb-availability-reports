@@ -4,7 +4,8 @@ conference posts them and only while BetMGM lists a conference game (owner Dec 3
   python3 scripts/wcbb_reports.py due            prints the conferences that are due now (nothing = no page is opened)
   python3 scripts/wcbb_reports.py read SEC B10   opens each conference's public report viewer once and saves changes
 
-Posting times: the evening before (all but the Big East, about 6:00-6:10 PM Arizona) and on game day a fixed time before tip.
+Posting times: the evening before (all but the Big East, about 6:00-6:10 PM Arizona) and on game day a fixed time before tip;
+a report still pending names its own time and is read again just after it.
 Writes wlines/reports.jsonl (one row per game when its report changed) and wlines/reports_state.json (last look per conference)."""
 import asyncio, datetime as dt, json, pathlib, re, sys
 from zoneinfo import ZoneInfo
@@ -44,11 +45,11 @@ def lined(now):
 def due(now):
     st = state(); out = []
     for c, tips in sorted(lined(now).items()):
-        s = st.get(c) or {}; seen = ts(s['last']) if s.get('last') else dt.datetime(2026, 1, 1, tzinfo=UTC); pend = {ts(x) for x in s.get('pending') or []}; want = False
+        s = st.get(c) or {}; seen = ts(s['last']) if s.get('last') else dt.datetime(2026, 1, 1, tzinfo=UTC); pend = {ts(a): ts(b) for a, b in s.get('pending') or []}; want = False
         for tip in tips:
             eve = dt.datetime.combine(tip.astimezone(AZ).date() - dt.timedelta(days=1), dt.time(18, 15), AZ)
             at = tip - dt.timedelta(minutes=LEAD[c]); cps = ([] if c == 'BE' else [eve]) + [at + dt.timedelta(minutes=6)]
-            if tip in pend: cps += [eve + dt.timedelta(minutes=30), at + dt.timedelta(minutes=21), at + dt.timedelta(minutes=45)]     # still "pending" at the last look
+            if tip in pend: cps += [pend[tip] + dt.timedelta(minutes=m) for m in (6, 21, 45)]     # "pending" at the last look: the page itself says when to expect it
             want |= any(seen < p <= now for p in cps)
         if want: out.append(c)
     return out
@@ -103,7 +104,7 @@ async def read(confs):
                 if last.get((c, g['g'])) != r: last[(c, g['g'])] = r; new.append({'t': now, **r})
             if new:
                 with open(LOG, 'a') as f: f.writelines(json.dumps(r, separators=(',', ':')) + '\n' for r in new)
-            st[c] = {'last': now, 'pending': [g['start'] for g in G if 'pending' in g['type'].lower() and g['start']]}
+            st[c] = {'last': now, 'pending': [[g['start'], g['posted']] for g in G if 'pending' in g['type'].lower() and g['start'] and g['posted']]}
             print(c, len(G), 'games,', len(st[c]['pending']), 'pending,', len(new), 'changed,', sum(len(g['pl']) for g in G), 'players listed')
         await b.close()
     STATE.write_text(json.dumps(st, separators=(',', ':')))

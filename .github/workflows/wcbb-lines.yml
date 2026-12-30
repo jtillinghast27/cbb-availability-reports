@@ -2,7 +2,8 @@ name: Women's lines (BetMGM, pre-game)
 # Public pre-game women's college basketball lines and finals, saved on branch `wcbb-lines` as wlines/<date>.jsonl
 # (change-only rows), for a personal women's sheet (owner Dec 30 2026). Same loop pattern as an-live.yml: one run polls
 # every 5 minutes for up to 5 h 40 min and starts the next run itself, 4:00 AM - 11:55 PM Arizona. The schedule is only a
-# restart backstop. Public data only; no credentials. Public repo = free Actions minutes.
+# restart backstop. Public data only. The optional secret WCBB_SHEET_TOKEN only starts the owner's sheet job (scripts/wcbb_ping.py).
+# Public repo = free Actions minutes.
 on:
   schedule:
     - cron: '23 11-23 * * *'
@@ -33,6 +34,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           ONCE: ${{ github.event.inputs.seconds }}
+          WCBB_SHEET_TOKEN: ${{ secrets.WCBB_SHEET_TOKEN }}
         run: |
           set +e
           t0=$(date +%s); last=""
@@ -43,6 +45,12 @@ jobs:
             tmp=$(mktemp -d); cp -r wlines "$tmp/"; ( cd "$tmp" && git init -q -b wcbb-lines && git add wlines && \
               git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Women's lines $(date -u +%Y-%m-%dT%H:%MZ)" && \
               git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" wcbb-lines ) && last="$sum"; rm -rf "$tmp"; }
-          if [ "$ONCE" = "once" ]; then python3 scripts/wcbb_lines.py 10 300; publish; exit 0; fi
-          while inwin && [ $(( $(date +%s) - t0 )) -lt 20400 ]; do python3 scripts/wcbb_lines.py 10 300; publish; sleep 290; done
+          # official availability reports: a page is opened only around the times a conference posts, and only for games BetMGM lists
+          reports(){
+            due=$(python3 scripts/wcbb_reports.py due); [ -z "$due" ] && return 0
+            [ -n "$pw" ] || { python3 -m pip install -q --disable-pip-version-check playwright==1.58.0 && python3 -m playwright install --with-deps chromium >/dev/null 2>&1 && pw=1; }
+            timeout 200 python3 scripts/wcbb_reports.py read $due; }
+          pass(){ python3 scripts/wcbb_lines.py 10 300; reports; publish; python3 scripts/wcbb_ping.py; }
+          if [ "$ONCE" = "once" ]; then pass; exit 0; fi
+          while inwin && [ $(( $(date +%s) - t0 )) -lt 20400 ]; do pass; sleep 285; done
           if inwin; then gh workflow run wcbb-lines.yml --repo "${{ github.repository }}" -f seconds=loop && echo "next run started"; fi
