@@ -47,3 +47,15 @@ if mode == 'wn':
                 if len(T) >= 2 and len(p) == 2: f.write('\t'.join([str(d), T[0], T[1], *p, *(r + ['', ''])[:2], *(v + ['', ''])[:2], *(w + [''])[:1]]) + '\n'); k += 1
             n += k; d += datetime.timedelta(days=1); time.sleep(4)
         print(y, n, flush=True)
+if mode == 'tsi':
+    import html
+    f = open(OUT / 'tsi.tsv', 'w')
+    for u in open('data/wcbb_vsin_urls.txt').read().split():
+        s, t = get(u)
+        if s in (403, 429): print('refused, stopping', s); break
+        d = (re.findall(r'article:published_time" content="([^"]+)"', t) or [''])[0]; k = 0
+        for i, tb in enumerate(re.findall(r'<table.*?</table>', t, re.S)):
+            for tr in re.findall(r'<tr.*?</tr>', tb, re.S):
+                c = [html.unescape(re.sub(r'<[^>]+>', '', x)).strip() for x in re.findall(r'<t[dh].*?</t[dh]>', tr, re.S)]
+                if len(c) >= 4: f.write('\t'.join([d, u.rstrip('/').split('/')[-1], str(i), *c]) + '\n'); k += 1
+        print(d[:10], k, flush=True); time.sleep(4)
