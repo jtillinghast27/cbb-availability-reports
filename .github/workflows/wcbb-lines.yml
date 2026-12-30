@@ -38,7 +38,7 @@ jobs:
           t0=$(date +%s); last=""
           inwin(){ h=$(date -u -d "-7 hours" +%H); [ "$h" -ge 4 ]; }
           publish(){
-            [ -d wlines ] || return 0
+            [ -d wlines ] || return 0; rm -f wlines/torvik_try.txt
             sum=$(cat wlines/* | sha1sum); [ "$sum" = "$last" ] && return 0
             tmp=$(mktemp -d); cp -r wlines "$tmp/"; ( cd "$tmp" && git init -q -b wcbb-lines && git add wlines && \
               git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Women's lines $(date -u +%Y-%m-%dT%H:%MZ)" && \
