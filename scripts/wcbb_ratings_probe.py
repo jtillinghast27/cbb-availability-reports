@@ -59,3 +59,9 @@ if mode == 'tsi':
                 c = [html.unescape(re.sub(r'<[^>]+>', '', x)).strip() for x in re.findall(r'<t[dh].*?</t[dh]>', tr, re.S)]
                 if len(c) >= 4: f.write('\t'.join([d, u.rstrip('/').split('/')[-1], str(i), *c]) + '\n'); k += 1
         print(d[:10], k, flush=True); time.sleep(4)
+if mode == 'inj':
+    for n, u in {'espn_page.html': 'https://www.espn.com/womens-college-basketball/injuries', 'covers.html': 'https://www.covers.com/sport/basketball/wncaab/injuries',
+                 'an.html': 'https://www.actionnetwork.com/ncaaw/injury-report', 'bigeast_news.html': 'https://www.bigeast.com/news/2025/12/12/general-big-east-to-provide-public-availability-reports-for-mens-and-womens-basketball.aspx',
+                 'sec.html': 'https://www.secsports.com/reports', 'sec_w.html': 'https://www.secsports.com/wbbreports', 'bigten.html': 'https://bigten.org/wbb/article/blt6104802d73ee5b13/', 'big12.html': 'https://big12sports.com/sports/womens-basketball',
+                 'tipoff.html': 'https://tipoffstatus.com/', 'rotowire.html': 'https://www.rotowire.com/wcbasketball/news.php?view=injuries'}.items():
+        s, t = get(u); print(n, s, len(t), re.sub(r'\s+', ' ', (re.findall(r'<title[^>]*>(.*?)</title>', t, re.S) or [''])[0])[:120]); (OUT / n).write_text(t); time.sleep(3)
