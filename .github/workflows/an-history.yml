@@ -1,0 +1,42 @@
+name: Action Network BetMGM line history (openers)
+# BetMGM line history (full game + first half) for today's and tomorrow's men's college basketball games from Action Network's
+# public API, saved on branch `an-history` as anhist/<YYYYMMDD>.json. Action Network deletes a game's history after the game,
+# so several runs a day keep a merged copy. Used by the CBB model's daily opener log (RR13): true opener and its time.
+# Owner Dec 31 2026 9:41 AM: must not depend on the laptop. Public data only; no credentials. Public repo = free minutes.
+on:
+  schedule:
+    - cron: '30 12 * * *'   # 5:30 AM AZ
+    - cron: '30 15 * * *'   # 8:30 AM AZ
+    - cron: '20 17 * * *'   # 10:20 AM AZ
+    - cron: '30 20 * * *'   # 1:30 PM AZ
+    - cron: '30 23 * * *'   # 4:30 PM AZ
+    - cron: '30 2 * * *'    # 7:30 PM AZ
+  workflow_dispatch:
+    inputs:
+      dates:
+        description: 'YYYYMMDD dates separated by spaces (default: today and tomorrow, AZ)'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: an-history
+  cancel-in-progress: false
+jobs:
+  snap:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore saved days
+        run: |
+          git fetch -q --depth 1 origin an-history && git checkout -q origin/an-history -- anhist 2>/dev/null || true
+          git reset -q
+      - name: Snapshot
+        run: python3 scripts/an_history.py ${{ github.event.inputs.dates }}
+      - name: Publish
+        run: |
+          tmp=$(mktemp -d); cp -r anhist "$tmp/"; cd "$tmp"
+          git init -q -b an-history && git add anhist
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Action Network BetMGM history $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" an-history

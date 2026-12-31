@@ -1,0 +1,46 @@
+name: ESPN referee crew timing
+# When ESPN first lists the referee crew for each men's D1 game (owner Dec 31 2026 9:41 AM: run the crew tracker without the
+# laptop, through at least Jan 5). Saved on branch `crew-timing` as crewtime/<YYYYMMDD>.json. A run LOOPS in ~5-min slots
+# (publish after each) for up to 5 h 40 min, 6:00 AM - 10:30 PM Arizona, then starts the next run itself; the hourly schedule
+# is only a restart backstop (one run at a time). Public data only; no credentials. Public repo = free minutes.
+on:
+  schedule:
+    - cron: '13 13-23 * * *'
+    - cron: '13 0-5 * * *'
+  workflow_dispatch:
+    inputs:
+      seconds:
+        description: "'loop' (default) or seconds for one test slot"
+        required: false
+        default: 'loop'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: crew-timing
+  cancel-in-progress: false
+jobs:
+  poll:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore saved days
+        run: |
+          git fetch -q --depth 1 origin crew-timing && git checkout -q origin/crew-timing -- crewtime 2>/dev/null || true
+          git reset -q
+      - name: Poll and publish in 5-minute slots
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          t0=$(date +%s); once="${{ github.event.inputs.seconds }}"
+          inwin(){ h=$(date -u -d "-7 hours" +%-H); m=$(date -u -d "-7 hours" +%-M); [ "$h" -ge 6 ] && { [ "$h" -lt 22 ] || { [ "$h" -eq 22 ] && [ "$m" -le 30 ]; }; }; }
+          publish(){
+            [ -d crewtime ] || return 0
+            tmp=$(mktemp -d); cp -r crewtime "$tmp/"; ( cd "$tmp" && git init -q -b crew-timing && git add crewtime && \
+              git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Crew timing $(date -u +%Y-%m-%dT%H:%MZ)" && \
+              git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" crew-timing ); rm -rf "$tmp"; }
+          if [ -n "$once" ] && [ "$once" != "loop" ]; then python3 scripts/crew_timing.py "$once"; publish; exit 0; fi
+          while inwin && [ $(( $(date +%s) - t0 )) -lt 20400 ]; do python3 scripts/crew_timing.py 270; publish; done
+          if inwin; then gh workflow run crew-timing.yml --repo "${{ github.repository }}" -f seconds=loop && echo "next run started"; fi
