@@ -33,10 +33,10 @@ if mode == 'bpi':
             f.write('\t'.join('' if v is None else str(v) for v in r) + '\n'); bad = bad + 1 if r[1] != 200 else 0
             if bad > 200: print('stopping: refused or missing', k); break
             if k % 1000 == 0: print(k, round(time.time() - t0), flush=True)
-if mode == 'wn':
+if mode in ('wn', 'wnold'):
     import datetime
     f = open(OUT / 'wn.tsv', 'w'); n = 0
-    for y, a, b in ((2027, '2026-11-12', '2026-12-29'), (2026, '2025-11-12', '2026-04-05'), (2025, '2024-11-12', '2025-04-06')):
+    for y, a, b in (((2024, '2023-11-12', '2024-04-07'), (2023, '2022-11-12', '2023-04-02')) if mode == 'wnold' else ((2027, '2026-11-12', '2026-12-29'), (2026, '2025-11-12', '2026-04-05'), (2025, '2024-11-12', '2025-04-06'))):
         d = datetime.date.fromisoformat(a)
         while d <= datetime.date.fromisoformat(b):
             s, t = get(f'https://www.warrennolan.com/basketballw/{y}/predict-winners?date={d}'); k = 0
