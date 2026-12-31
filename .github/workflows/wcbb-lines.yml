@@ -1,8 +1,10 @@
 name: Women's lines (BetMGM, pre-game)
 # Public pre-game women's college basketball lines and finals, saved on branch `wcbb-lines` as wlines/<date>.jsonl
 # (change-only rows), for a personal women's sheet (owner Dec 30 2026). Same loop pattern as an-live.yml: one run polls
-# every 5 minutes for up to 5 h 40 min and starts the next run itself, 4:00 AM - 11:55 PM Arizona. The schedule is only a
-# restart backstop. Public data only. The optional secret WCBB_SHEET_TOKEN only starts the owner's sheet job (scripts/wcbb_ping.py).
+# every 5 minutes for up to 5 h 40 min (every 30 minutes midnight - 4 AM Arizona) and queues the next run itself, around the
+# clock until the season ends. Dec 31 2026: it used to stop at midnight and GitHub never fired the 4:23 AM restart, so no lines
+# until 8:33 AM. The next run is queued early in each run, so it also takes over if a run dies. The schedule is only a backstop.
+# From 6:05 AM the loop also starts the owner's morning model (scripts/wcbb_morning.py). Public data only. The optional secret WCBB_SHEET_TOKEN only starts the owner's sheet job (scripts/wcbb_ping.py).
 # Public repo = free Actions minutes.
 on:
   schedule:
@@ -38,7 +40,8 @@ jobs:
         run: |
           set +e
           t0=$(date +%s); last=""
-          inwin(){ h=$(date -u -d "-7 hours" +%H); [ "$h" -ge 4 ]; }
+          season(){ [[ "$(date -u -d '-7 hours' +%F)" < "2027-04-08" ]]; }
+          night(){ [ "$(date -u -d '-7 hours' +%-H)" -lt 4 ]; }
           publish(){
             [ -d wlines ] || return 0; rm -f wlines/torvik_try.txt
             sum=$(cat wlines/* | sha1sum); [ "$sum" = "$last" ] && return 0
@@ -50,7 +53,12 @@ jobs:
             due=$(python3 scripts/wcbb_reports.py due); [ -z "$due" ] && return 0
             [ -n "$pw" ] || { python3 -m pip install -q --disable-pip-version-check playwright==1.58.0 && python3 -m playwright install --with-deps chromium >/dev/null 2>&1 && pw=1; }
             timeout 200 python3 scripts/wcbb_reports.py read $due; }
-          pass(){ python3 scripts/wcbb_lines.py 10 300; reports; publish; python3 scripts/wcbb_ping.py; }
+          pass(){ python3 scripts/wcbb_lines.py 10 300; reports; publish; python3 scripts/wcbb_ping.py; python3 scripts/wcbb_morning.py; }
           if [ "$ONCE" = "once" ]; then pass; exit 0; fi
-          while inwin && [ $(( $(date +%s) - t0 )) -lt 20400 ]; do pass; sleep 285; done
-          if inwin; then gh workflow run wcbb-lines.yml --repo "${{ github.repository }}" -f seconds=loop && echo "next run started"; fi
+          n=0
+          while season && [ $(( $(date +%s) - t0 )) -lt 20400 ]; do
+            if ! night || [ $((n % 6)) -eq 0 ]; then pass; fi
+            n=$((n+1))
+            if [ "$n" -eq 2 ]; then gh workflow run wcbb-lines.yml --repo "${{ github.repository }}" -f seconds=loop && echo "next run queued"; fi
+            sleep 285
+          done
