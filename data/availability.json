@@ -1463,7 +1463,40 @@
    "text": "No BIG EAST Games Today"
   },
   "MVC": {
-   "games": [],
+   "games": [
+    {
+     "away": "UIC",
+     "date": "2027-01-01",
+     "gameId": "10004424",
+     "home": "Belmont",
+     "location": "Nashville, TN",
+     "neutral": false,
+     "players": [],
+     "postedTime": "21:00:00",
+     "postedUtc": "2027-01-01T03:00:00Z",
+     "publishDate": "2026-12-31",
+     "reportType": "Report Pending",
+     "startUtc": "2027-01-01T22:00:00Z",
+     "time": "16:00:00",
+     "tz": "CT"
+    },
+    {
+     "away": "Drake",
+     "date": "2027-01-01",
+     "gameId": "10004621",
+     "home": "Murray State",
+     "location": "Murray, KY",
+     "neutral": false,
+     "players": [],
+     "postedTime": "21:00:00",
+     "postedUtc": "2027-01-01T03:00:00Z",
+     "publishDate": "2026-12-31",
+     "reportType": "Report Pending",
+     "startUtc": "2027-01-01T21:00:00Z",
+     "time": "15:00:00",
+     "tz": "CT"
+    }
+   ],
    "sourceUrl": "https://mvc-sports.com/sports/2025/12/27/MBB_1227251036.aspx"
   },
   "SunBelt": {
@@ -1471,7 +1504,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "211f6af38e070d1b",
- "fetchedUtc": "2026-12-30T23:33:53Z",
+ "contentHash": "19988e88f83beb16",
+ "fetchedUtc": "2026-12-31T06:01:21Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
