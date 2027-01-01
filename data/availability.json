@@ -15,7 +15,7 @@
     {
      "away": "UIC",
      "date": "2027-01-01",
-     "gameId": "10004424",
+     "gameId": "10004425",
      "home": "Belmont",
      "location": "Nashville, TN",
      "neutral": false,
@@ -83,7 +83,7 @@
       {
        "number": "14",
        "player": "Andy Johnson",
-       "status": "Questionable",
+       "status": "Game Time Decision",
        "team": "UIC"
       },
       {
@@ -195,10 +195,10 @@
        "team": "Belmont"
       }
      ],
-     "postedTime": "21:00:00",
-     "postedUtc": "2027-01-01T03:00:00Z",
-     "publishDate": "2026-12-31",
-     "reportType": "Initial",
+     "postedTime": "14:00:00",
+     "postedUtc": "2027-01-01T20:00:00Z",
+     "publishDate": "2027-01-01",
+     "reportType": "Game Day",
      "startUtc": "2027-01-01T22:00:00Z",
      "time": "16:00:00",
      "tz": "CT"
@@ -222,7 +222,7 @@
     {
      "away": "Drake",
      "date": "2027-01-01",
-     "gameId": "10004621",
+     "gameId": "10004622",
      "home": "Murray State",
      "location": "Murray, KY",
      "neutral": false,
@@ -402,10 +402,10 @@
        "team": "Murray State"
       }
      ],
-     "postedTime": "21:00:00",
-     "postedUtc": "2027-01-01T03:00:00Z",
-     "publishDate": "2026-12-31",
-     "reportType": "Initial",
+     "postedTime": "13:00:00",
+     "postedUtc": "2027-01-01T19:00:00Z",
+     "publishDate": "2027-01-01",
+     "reportType": "Game Day",
      "startUtc": "2027-01-01T21:00:00Z",
      "time": "15:00:00",
      "tz": "CT"
@@ -422,8 +422,8 @@
      "postedUtc": "2027-01-02T03:00:00Z",
      "publishDate": "2027-01-01",
      "reportType": "Report Pending",
-     "startUtc": "2027-01-02T21:00:00Z",
-     "time": "15:00:00",
+     "startUtc": "2027-01-02T19:00:00Z",
+     "time": "13:00:00",
      "tz": "CT"
     },
     {
@@ -450,7 +450,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "d6efb3ff82084083",
- "fetchedUtc": "2027-01-01T06:34:50Z",
+ "contentHash": "22aac154cf589660",
+ "fetchedUtc": "2027-01-01T23:29:22Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
