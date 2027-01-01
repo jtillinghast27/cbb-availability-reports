@@ -204,6 +204,22 @@
      "tz": "CT"
     },
     {
+     "away": "Southern Illinois",
+     "date": "2027-01-02",
+     "gameId": "10004472",
+     "home": "Valparaiso",
+     "location": "Valparaiso, IN",
+     "neutral": false,
+     "players": [],
+     "postedTime": "21:00:00",
+     "postedUtc": "2027-01-02T03:00:00Z",
+     "publishDate": "2027-01-01",
+     "reportType": "Report Pending",
+     "startUtc": "2027-01-02T20:00:00Z",
+     "time": "14:00:00",
+     "tz": "CT"
+    },
+    {
      "away": "Drake",
      "date": "2027-01-01",
      "gameId": "10004621",
@@ -393,6 +409,38 @@
      "startUtc": "2027-01-01T21:00:00Z",
      "time": "15:00:00",
      "tz": "CT"
+    },
+    {
+     "away": "Evansville",
+     "date": "2027-01-02",
+     "gameId": "10004772",
+     "home": "Northern Iowa",
+     "location": "Cedar Falls, IA",
+     "neutral": false,
+     "players": [],
+     "postedTime": "21:00:00",
+     "postedUtc": "2027-01-02T03:00:00Z",
+     "publishDate": "2027-01-01",
+     "reportType": "Report Pending",
+     "startUtc": "2027-01-02T21:00:00Z",
+     "time": "15:00:00",
+     "tz": "CT"
+    },
+    {
+     "away": "Indiana State",
+     "date": "2027-01-02",
+     "gameId": "10004774",
+     "home": "Illinois State",
+     "location": "Normal, IL",
+     "neutral": false,
+     "players": [],
+     "postedTime": "21:00:00",
+     "postedUtc": "2027-01-02T03:00:00Z",
+     "publishDate": "2027-01-01",
+     "reportType": "Report Pending",
+     "startUtc": "2027-01-02T22:00:00Z",
+     "time": "16:00:00",
+     "tz": "CT"
     }
    ],
    "sourceUrl": "https://mvc-sports.com/sports/2025/12/27/MBB_1227251036.aspx"
@@ -402,7 +450,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "1b2e236c093d202f",
- "fetchedUtc": "2027-01-01T03:11:11Z",
+ "contentHash": "d6efb3ff82084083",
+ "fetchedUtc": "2027-01-01T06:34:50Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
