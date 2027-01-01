@@ -19,11 +19,186 @@
      "home": "Belmont",
      "location": "Nashville, TN",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "Ahmad Henderson",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "1",
+       "player": "Jayce Nathaniel",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "2",
+       "player": "Elijah Garrett",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "3",
+       "player": "Asa Thomas",
+       "status": "Out",
+       "team": "UIC"
+      },
+      {
+       "number": "4",
+       "player": "Nano Barrantes",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "5",
+       "player": "Rashund Washington",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "6",
+       "player": "DJ Hudson",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "8",
+       "player": "Mario Wooden",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "10",
+       "player": "Lucas Scroggins",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "13",
+       "player": "Rocco Pagliocca",
+       "status": "Out",
+       "team": "UIC"
+      },
+      {
+       "number": "14",
+       "player": "Andy Johnson",
+       "status": "Questionable",
+       "team": "UIC"
+      },
+      {
+       "number": "18",
+       "player": "Dikembe Shaw",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "22",
+       "player": "Mekhi Lowery",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "23",
+       "player": "Gabe Cupps",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "55",
+       "player": "Benny Gealer",
+       "status": "Available",
+       "team": "UIC"
+      },
+      {
+       "number": "0",
+       "player": "Ethan Sage",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "1",
+       "player": "Matthew Zobrist",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "2",
+       "player": "Jack Smiley",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "3",
+       "player": "Isaiah West",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "4",
+       "player": "Aleksa Ristic",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "5",
+       "player": "Eoin Dillon",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "8",
+       "player": "Eli Brown",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "9",
+       "player": "Vincent Neugebauer",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "10",
+       "player": "Jabez Jenkins",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "11",
+       "player": "Kayden Fish",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "13",
+       "player": "Cooper Haynes",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "22",
+       "player": "Cooper Knowles",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "23",
+       "player": "Charlie Gersmehl",
+       "status": "Available",
+       "team": "Belmont"
+      },
+      {
+       "number": "33",
+       "player": "Graydon Lemke",
+       "status": "Available",
+       "team": "Belmont"
+      }
+     ],
      "postedTime": "21:00:00",
      "postedUtc": "2027-01-01T03:00:00Z",
      "publishDate": "2026-12-31",
-     "reportType": "Report Pending",
+     "reportType": "Initial",
      "startUtc": "2027-01-01T22:00:00Z",
      "time": "16:00:00",
      "tz": "CT"
@@ -35,11 +210,186 @@
      "home": "Murray State",
      "location": "Murray, KY",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "Dothan Ijadimbola",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "1",
+       "player": "Owen Larson",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "2",
+       "player": "Griffen Goodbary",
+       "status": "Out",
+       "team": "Drake"
+      },
+      {
+       "number": "3",
+       "player": "Dre Kindell",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "4",
+       "player": "Jon Carroll",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "6",
+       "player": "Justin Burns",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "7",
+       "player": "Gio Quiles",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "10",
+       "player": "Eli Shetlar",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "11",
+       "player": "LJ Rush",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "13",
+       "player": "Mason Matulis",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "20",
+       "player": "Bryson Bahl",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "21",
+       "player": "Andrew Alia",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "22",
+       "player": "Miles Flemons",
+       "status": "Out",
+       "team": "Drake"
+      },
+      {
+       "number": "32",
+       "player": "Gabe Oldham",
+       "status": "Available",
+       "team": "Drake"
+      },
+      {
+       "number": "0",
+       "player": "Kaden Magwood",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "2",
+       "player": "Mathis Courbon",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "4",
+       "player": "Mark Padjen",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "6",
+       "player": "Christian Jones",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "7",
+       "player": "Ben Shtolzberg",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "8",
+       "player": "Talis Soulhac",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "9",
+       "player": "Pavle Nikolic",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "11",
+       "player": "Brigham Rogers",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "13",
+       "player": "Navon Shabazz",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "14",
+       "player": "Lachlan Crate",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "16",
+       "player": "Jonas Boulefaa",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "23",
+       "player": "Shon Tupuola",
+       "status": "Out",
+       "team": "Murray State"
+      },
+      {
+       "number": "25",
+       "player": "Dillon Butler",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "34",
+       "player": "Brayden Shorter",
+       "status": "Available",
+       "team": "Murray State"
+      },
+      {
+       "number": "77",
+       "player": "Roman Domon",
+       "status": "Available",
+       "team": "Murray State"
+      }
+     ],
      "postedTime": "21:00:00",
      "postedUtc": "2027-01-01T03:00:00Z",
      "publishDate": "2026-12-31",
-     "reportType": "Report Pending",
+     "reportType": "Initial",
      "startUtc": "2027-01-01T21:00:00Z",
      "time": "15:00:00",
      "tz": "CT"
@@ -52,7 +402,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "f41abba97e5df2db",
- "fetchedUtc": "2026-12-31T23:26:13Z",
+ "contentHash": "1b2e236c093d202f",
+ "fetchedUtc": "2027-01-01T03:11:11Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
