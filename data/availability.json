@@ -210,11 +210,192 @@
      "home": "Valparaiso",
      "location": "Valparaiso, IN",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "Jeremiah Jackson",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "1",
+       "player": "Jalen Haynes",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "4",
+       "player": "Daniel Pauliukonis",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "5",
+       "player": "Pietro Ranieri",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "10",
+       "player": "Damien Mayo",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "14",
+       "player": "Luke Walsh",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "21",
+       "player": "Caden Hawkins",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "23",
+       "player": "Jaxson Fugate",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "24",
+       "player": "Luke Susko",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "30",
+       "player": "Donovan Hill",
+       "status": "Out",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "33",
+       "player": "Jaheem Webber",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "35",
+       "player": "Max Pikaar",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "50",
+       "player": "Ty Laur",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "88",
+       "player": "Brock McClure",
+       "status": "Available",
+       "team": "Southern Illinois"
+      },
+      {
+       "number": "0",
+       "player": "Rajan Roberts",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "1",
+       "player": "Justus McNair",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "2",
+       "player": "Rakim Chaney",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "3",
+       "player": "Dylan Moles",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "4",
+       "player": "Bruno Alocen",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "5",
+       "player": "Camden Webster",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "7",
+       "player": "JT Pettigrew",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "10",
+       "player": "Justin Curry",
+       "status": "Out",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "11",
+       "player": "George Richardson",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "12",
+       "player": "Kai Yu",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "13",
+       "player": "Carter Hopoi",
+       "status": "Doubtful",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "14",
+       "player": "Hudson Scroggins",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "15",
+       "player": "Kobe Walker",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "23",
+       "player": "Terron Garrett",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "32",
+       "player": "Nick Lombardi",
+       "status": "Available",
+       "team": "Valparaiso"
+      },
+      {
+       "number": "44",
+       "player": "Sader Servilus",
+       "status": "Available",
+       "team": "Valparaiso"
+      }
+     ],
      "postedTime": "21:00:00",
      "postedUtc": "2027-01-02T03:00:00Z",
      "publishDate": "2027-01-01",
-     "reportType": "Report Pending",
+     "reportType": "Initial",
      "startUtc": "2027-01-02T20:00:00Z",
      "time": "14:00:00",
      "tz": "CT"
@@ -417,11 +598,186 @@
      "home": "Northern Iowa",
      "location": "Cedar Falls, IA",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "Bryce Quinet",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "1",
+       "player": "Makuei Riek",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "3",
+       "player": "Rafayel Masumyan",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "4",
+       "player": "Luke Ellspermann",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "5",
+       "player": "Junior Kemm",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "6",
+       "player": "David Nejezchleb",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "7",
+       "player": "Yannick Pinas",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "8",
+       "player": "Jake Genschaw",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "9",
+       "player": "Max Langenfeld",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "13",
+       "player": "James Dyson-Merwe",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "23",
+       "player": "AJ Casey",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "24",
+       "player": "Caden Symons",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "32",
+       "player": "Bryce Renn",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "33",
+       "player": "Aaron Gutman",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "96",
+       "player": "Gustav Winther",
+       "status": "Available",
+       "team": "Evansville"
+      },
+      {
+       "number": "0",
+       "player": "Redek Born",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "1",
+       "player": "Greyson Uelmen",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "2",
+       "player": "Geon Hutchins",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "3",
+       "player": "Tate McCubbin",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "5",
+       "player": "Jaydon Kimbrough",
+       "status": "Out",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "7",
+       "player": "Jules Isebaert",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "8",
+       "player": "Carson Vis",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "9",
+       "player": "Levi Valdo",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "15",
+       "player": "Cade Courbat",
+       "status": "Out",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "22",
+       "player": "Kyle Pock",
+       "status": "Questionable",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "24",
+       "player": "Jalen Wilson",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "31",
+       "player": "Isaiah Johnson-Arigu",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "32",
+       "player": "Will Gerdes",
+       "status": "Available",
+       "team": "Northern Iowa"
+      },
+      {
+       "number": "35",
+       "player": "Ian Smikle",
+       "status": "Available",
+       "team": "Northern Iowa"
+      }
+     ],
      "postedTime": "21:00:00",
      "postedUtc": "2027-01-02T03:00:00Z",
      "publishDate": "2027-01-01",
-     "reportType": "Report Pending",
+     "reportType": "Initial",
      "startUtc": "2027-01-02T19:00:00Z",
      "time": "13:00:00",
      "tz": "CT"
@@ -433,11 +789,198 @@
      "home": "Illinois State",
      "location": "Normal, IL",
      "neutral": false,
-     "players": [],
+     "players": [
+      {
+       "number": "0",
+       "player": "DeShawn Denson",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "1",
+       "player": "EJ McQuillan",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "2",
+       "player": "Meechie White",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "3",
+       "player": "EJ Hazelett",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "5",
+       "player": "Chance Puryear",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "7",
+       "player": "Karmani Gregory",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "9",
+       "player": "Duce Paschal",
+       "status": "Questionable",
+       "team": "Indiana State"
+      },
+      {
+       "number": "11",
+       "player": "Kingston Land",
+       "status": "Out",
+       "team": "Indiana State"
+      },
+      {
+       "number": "12",
+       "player": "Greyson Pritzl",
+       "status": "Out",
+       "team": "Indiana State"
+      },
+      {
+       "number": "13",
+       "player": "Maguire Mitchell",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "15",
+       "player": "Aleksa Vlajic",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "21",
+       "player": "Martin Kaupanger",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "23",
+       "player": "Ian Thomas",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "32",
+       "player": "Kade Speckman",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "35",
+       "player": "Jackson Cooper",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "45",
+       "player": "Alessio Calamita",
+       "status": "Available",
+       "team": "Indiana State"
+      },
+      {
+       "number": "0",
+       "player": "Noah Cleveland",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "1",
+       "player": "Deng Garang",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "2",
+       "player": "Isaac Ericksen",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "3",
+       "player": "Mason Klabo",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "4",
+       "player": "Leyton Wolf",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "5",
+       "player": "Demarion Burch",
+       "status": "Questionable",
+       "team": "Illinois State"
+      },
+      {
+       "number": "9",
+       "player": "Malik Messina-Moore",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "11",
+       "player": "Johnny Kinziger",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "12",
+       "player": "Matthew Szafoni",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "13",
+       "player": "Ty Blake",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "15",
+       "player": "Nick Allen",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "24",
+       "player": "Zaxton King",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "25",
+       "player": "Jordan Williams",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "33",
+       "player": "Louie Semona",
+       "status": "Available",
+       "team": "Illinois State"
+      },
+      {
+       "number": "35",
+       "player": "Chase Walker",
+       "status": "Available",
+       "team": "Illinois State"
+      }
+     ],
      "postedTime": "21:00:00",
      "postedUtc": "2027-01-02T03:00:00Z",
      "publishDate": "2027-01-01",
-     "reportType": "Report Pending",
+     "reportType": "Initial",
      "startUtc": "2027-01-02T22:00:00Z",
      "time": "16:00:00",
      "tz": "CT"
@@ -450,7 +993,7 @@
    "sourceUrl": "https://sunbeltsports.org/news/2026/12/4/2026-27-mens-basketball-availability-report.aspx"
   }
  },
- "contentHash": "22aac154cf589660",
- "fetchedUtc": "2027-01-01T23:29:22Z",
+ "contentHash": "8bd345afda16653c",
+ "fetchedUtc": "2027-01-02T03:14:20Z",
  "note": "Public conference availability reports; see each sourceUrl for the official report."
 }
